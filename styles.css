@@ -250,6 +250,13 @@ a.app-card{text-decoration:none}
 .rev-grid img { width: 100%; max-width: 280px; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
 .rev-grid ul { padding-left: 1.2em; margin: 0 0 1.2em; }
 .rev-grid li { margin-bottom: .35em; }
+/* Libros del autor (portada) */
+.libros { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.libro { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: center; }
+.libro img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); }
+.libro h3 { font-size: 1.15rem; margin: 0 0 6px; }
+.libro p { color: var(--ink-soft); font-size: .95rem; margin: 0 0 12px; }
+@media (max-width: 760px) { .libros { grid-template-columns: 1fr; } .libro { grid-template-columns: 88px 1fr; gap: 16px; } }
 /* Carrusel de la portada (hero.js + initHero en app.js / site.js) */
 .hero-carrusel { background: var(--surface-2); box-shadow: 0 0 0 100vmax var(--surface-2); clip-path: inset(0 -100vmax); margin-top: -40px; padding-top: 20px; }
 .hero-carrusel .hero-nuevo { background: none; box-shadow: none; clip-path: none; }
