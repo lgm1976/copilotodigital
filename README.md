@@ -8,7 +8,7 @@ Fuente del sitio https://copilotodigital.es. Este repositorio es la única fuent
 | --- | --- |
 | `fuente/` | Contenido y plantilla: `content.js`, `content2.js` (guías y prompts), `content3.js` (novedades), `hero.js` (carrusel), `art.js`, `app.js`, `styles.css`, `index.html`, páginas estáticas, `cabecera.html` y `lastmod.json` |
 | `herramientas/` | `build.js`, `check.js`, `aplicar-cabecera.py`, `aplicar-analitica.py` y `construir.sh`, que los ejecuta en orden |
-| `recursos/` | Lo que se publica tal cual: retrato, portada de la revista, iconos, `CNAME`, verificación de Bing y la página de descarga |
+| `recursos/` | Lo que se publica tal cual: retrato, portada de la revista, iconos, tipografías (`fonts/`), `CNAME`, verificación de Bing y el PDF del extracto gratuito |
 | `registro/` | Registro de prompts y de guías semanales |
 
 ## Cómo se publica
