@@ -26,7 +26,7 @@ for(const f of files.filter(f=>f.endsWith('.html'))){const h=fs.readFileSync(f,'
  must(home.includes('class="hero-foto"')&&home.includes('/img/luis-retrato.png'),'portada sin el retrato');
  {const ns=(home.match(/class="hero hero-nuevo hc-slide/g)||[]).length;must(ns===5,'carrusel de portada con '+ns+' diapositivas (deben ser 5: portada, guías, prompts, novedades y revista; revisa hero.js)')}
  must(rd('site.js').includes('function initHero'),'site.js sin el comportamiento del carrusel');
- must(home.includes('Recibe un prompt cada semana')&&home.includes('/suscribirse/'),'portada sin la tarjeta de suscripción');
+ must(home.includes('Llévate gratis un extracto de la revista')&&home.includes('href="/descarga/"')&&home.includes('/suscribirse/'),'portada sin la tarjeta de suscripción');
  must(home.includes('class="rev-grid"')&&home.includes('/revista/portada-n1.jpg'),'portada sin la sección de la revista');
  must(home.includes('Últimas guías'),'portada sin la sección Últimas guías');
  for(const f of ['index.html','prompts/index.html','guias/index.html','novedades/index.html','sobre/index.html'])must(['/legal/#aviso','/legal/#condiciones','/legal/#privacidad'].every(x=>rd(f).includes(x)),'pie sin enlaces legales en '+f);
