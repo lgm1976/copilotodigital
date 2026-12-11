@@ -286,7 +286,6 @@ a.app-card{text-decoration:none}
 @media (prefers-reduced-motion: reduce) { .hc-slide, .hc-slide.is-active { transition: none; } }
 @media (max-width: 860px) {
   .hero-visual-anuncio, .hero-lista { justify-self: stretch; max-width: none; }
-  .hc-slide:not(:first-child) .hero-visual-anuncio .cover { display: none; }
   .hc-slide { align-content: start; gap: 24px; }
   .hc-slide:not(:first-child) { padding-top: 28px; }
   .hc-pistas { flex-wrap: nowrap; overflow-x: auto; gap: 4px; scrollbar-width: none; }
