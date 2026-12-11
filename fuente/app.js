@@ -189,7 +189,7 @@
     return '' +
     heroCarousel() +
 
-    '<section class="section"><div class="card"><h2>Recibe un prompt cada semana</h2><p>Prompts listos para copiar y guías cortas, directamente en tu correo. Sin spam.</p><div class="cta-row"><a class="btn primary" href="/suscribirse/">Suscribirme</a></div></div></section>' +
+    '<section class="section"><div class="card"><h2>Llévate gratis un extracto de la revista</h2><p>Cuatro páginas con dos rutinas para Outlook y Teams. Al confirmar tu correo te apuntas a la newsletter: prompts nuevos, guías y el aviso de cada número de la revista. Sin spam.</p><div class="cta-row"><a class="btn primary" href="/descarga/">Descargar gratis</a><a class="btn" href="/suscribirse/">Solo la newsletter</a></div></div></section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Las cuatro piezas de un buen encargo</h2><p>Casi todo lo que sale mal con Copilot se arregla añadiendo una de estas.</p></div></div>' +
       '<ol class="pieces">' +
