@@ -422,7 +422,7 @@ window.GUIDES = window.GUIDES.concat([
 <li>En eventos con audiencia grande, solo el organizador, los coorganizadores y los presentadores pueden usarlo.</li>
 <li>Apagar la transcripción no borra todo rastro: según las políticas de retención de Microsoft Purview de tu organización, las preguntas y respuestas de Copilot pueden conservarse con fines de cumplimiento.</li>
 <li>La documentación consultada no aclara si los invitados externos pueden usarlo ni qué idiomas admite. No lo des por hecho y pruébalo antes de una reunión importante.</li>
-<li>En reuniones con información muy delicada, acordad antes si se activa. Si preferís que no se use, la opción es desactivarlo en esa reunión.</li>
+<li>En reuniones con información muy delicada, conviene acordar antes si se activa. Si no se quiere que se use, la opción es desactivarlo en esa reunión.</li>
 </ul>
 <h2>Comprobaciones antes de empezar</h2>
 <ul>
