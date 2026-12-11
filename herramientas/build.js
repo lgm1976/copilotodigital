@@ -80,6 +80,8 @@ w.GUIDES.forEach(g=>{
 // Páginas estáticas: revista, legal, gracias y suscríbete (fuentes HTML completas en el proyecto)
 // En la carpeta de trabajo deben estar como revista.html, legal.html, gracias.html y suscribirse.html
 for(const s of ['revista','legal','suscribirse']){fs.mkdirSync(OUT+s,{recursive:true});fs.copyFileSync(SRC+s+'.html',OUT+s+'/index.html');urls.push([BASE+'/'+s+'/',lastmod('/'+s+'/',fs.readFileSync(SRC+s+'.html','utf8'))]);}
+// Página de descarga del extracto gratuito (formulario de Brevo) y su confirmación: fuera del sitemap, como gracias.
+fs.mkdirSync(OUT+'descarga',{recursive:true});fs.copyFileSync(SRC+'descarga.html',OUT+'descarga/index.html');fs.copyFileSync(SRC+'descarga-confirmacion.html',OUT+'descarga/confirmacion.html');
 fs.mkdirSync(OUT+'gracias',{recursive:true});
 fs.copyFileSync(SRC+'gracias.html',OUT+'gracias/index.html');
 fs.writeFileSync(OUT+'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
