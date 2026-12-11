@@ -73,5 +73,96 @@
       tile("Outlook", 40, 62) + tile("Teams", 470, 52) + tile("Excel", 32, 250) + tile("Word", 478, 232) + tile("PowerPoint", 264, 326) + win + '</svg>';
   }
 
-  window.ART = { icon: icon, cover: cover, hero: hero };
+
+  /* Diapositivas del carrusel de la portada: ilustraciones propias (800 x 240), con el mismo formato que el banner de las guías */
+  var INK = "#1d2030";
+  function bar(x, y, w, o, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="9" rx="4.5" fill="' + (c || INK) + '" opacity="' + (o || .3) + '"/>'; }
+  function panel() { return '<rect x="430" y="34" width="330" height="172" rx="18" fill="#fff" opacity=".97"/>'; }
+  function banner(a, b) {
+    return '<div class="cover hero-ilustra" style="background:linear-gradient(120deg,var(' + a + '),var(' + b + '))"><svg viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">';
+  }
+  /* Tarjeta con una muestra del trabajo en cada aplicación */
+  function docMock(app) {
+    var s = panel(), i, r, k;
+    if (app === "Excel") {
+      s += '<rect x="450" y="54" width="290" height="26" rx="6" fill="var(--g3)"/>';
+      for (r = 0; r < 4; r++) s += '<rect x="450" y="' + (84 + r * 28) + '" width="290" height="24" fill="' + (r % 2 ? '#f3f4f9' : '#fff') + '" stroke="#e2e5ee"/>';
+      s += '<path d="M547 54V176M643 54V176" stroke="#e2e5ee"/>';
+      s += bar(462, 63, 60, .9, "#fff") + bar(560, 63, 50, .9, "#fff") + bar(656, 63, 50, .9, "#fff");
+      for (r = 0; r < 4; r++) s += bar(462, 92 + r * 28, 56, .35) + bar(560, 92 + r * 28, 46, .25) + bar(656, 92 + r * 28, 40 + (r * 7) % 20, .25);
+      return s;
+    }
+    if (app === "Word") {
+      s += '<rect x="452" y="56" width="120" height="12" rx="4" fill="var(--g2)"/>';
+      var w = [286, 270, 286, 214, 250, 180];
+      for (i = 0; i < w.length; i++) s += bar(452, 82 + i * 17, w[i], .25);
+      return s;
+    }
+    if (app === "Outlook") {
+      for (k = 0; k < 4; k++) {
+        var y = 60 + k * 34;
+        s += '<circle cx="468" cy="' + (y + 5) + '" r="11" fill="var(--g1)" opacity="' + (1 - k * .15) + '"/>' +
+          bar(492, y, 150 - k * 12, .45) + bar(492, y + 14, 110, .18) + bar(690, y, 42, .2);
+        if (k < 3) s += '<path d="M452 ' + (y + 26) + 'H738" stroke="#e2e5ee"/>';
+      }
+      return s;
+    }
+    if (app === "Teams") {
+      s += '<rect x="452" y="56" width="190" height="44" rx="14" fill="var(--g2)"/>' + bar(468, 72, 150, .95, "#fff") + bar(468, 85, 100, .7, "#fff");
+      s += '<rect x="560" y="112" width="178" height="44" rx="14" fill="#eef0f6"/>' + bar(576, 128, 140, .4) + bar(576, 141, 96, .25);
+      s += '<circle cx="468" cy="182" r="4" fill="var(--g3)"/><circle cx="482" cy="182" r="4" fill="var(--g3)" opacity=".7"/><circle cx="496" cy="182" r="4" fill="var(--g3)" opacity=".4"/>';
+      return s;
+    }
+    if (app === "PowerPoint") {
+      s += '<rect x="452" y="56" width="286" height="120" rx="8" fill="#f3f4f9"/>';
+      var h = [40, 70, 52, 90, 62];
+      for (i = 0; i < 5; i++) s += '<rect x="' + (474 + i * 50) + '" y="' + (166 - h[i]) + '" width="28" height="' + h[i] + '" rx="4" fill="' + (i === 3 ? 'var(--g4)' : 'var(--g3)') + '" opacity=".85"/>';
+      return s;
+    }
+    s += '<rect x="452" y="56" width="180" height="42" rx="14" fill="#eef0f6"/>' + bar(468, 72, 140, .35) + bar(468, 85, 100, .22);
+    s += '<rect x="580" y="112" width="160" height="42" rx="14" fill="var(--accent)"/>' + bar(596, 128, 120, .9, "#fff") + bar(596, 141, 80, .6, "#fff");
+    return s;
+  }
+  /* Guías: el icono grande de la aplicación y una muestra de su trabajo */
+  function guia(app) {
+    var g = GRAD[app] || GRAD.Chat;
+    return banner(g[0], g[1]) +
+      '<circle cx="150" cy="120" r="92" fill="#fff" opacity=".08"/>' +
+      '<g transform="translate(70 52) scale(4.6)">' + glyph(app, "#fff") + '</g>' +
+      docMock(app) + '</svg></div>';
+  }
+  /* Prompts: las aplicaciones de la biblioteca y una tarjeta con huecos para rellenar */
+  function prompt() {
+    var apps = ["Outlook", "Teams", "Excel", "Word", "PowerPoint"], s = '';
+    apps.forEach(function (a, i) {
+      s += '<g transform="translate(' + (30 + i * 72) + ' 84)"><rect width="60" height="60" rx="16" fill="#fff" opacity=".2"/>' +
+        '<g transform="translate(14 14) scale(1.1)">' + glyph(a, "#fff") + '</g></g>';
+    });
+    s += '<text x="30" y="178" fill="#fff" opacity=".9" font-size="16" font-family="sans-serif">Un prompt, un hueco por rellenar</text>';
+    s += panel() + bar(452, 56, 160, .8);
+    s += bar(452, 80, 290, .25) + bar(452, 96, 230, .25);
+    s += '<rect x="452" y="114" width="100" height="26" rx="13" fill="#f3f4f9" stroke="var(--g3)" stroke-width="2" stroke-dasharray="5 4"/>' + bar(468, 122, 66, .4);
+    s += '<rect x="562" y="114" width="108" height="26" rx="13" fill="#f3f4f9" stroke="var(--g3)" stroke-width="2" stroke-dasharray="5 4"/>' + bar(578, 122, 74, .4);
+    s += '<rect x="452" y="150" width="130" height="26" rx="13" fill="#f3f4f9" stroke="var(--g3)" stroke-width="2" stroke-dasharray="5 4"/>' + bar(468, 158, 98, .4);
+    s += '<rect x="640" y="166" width="100" height="24" rx="12" fill="var(--g3)"/>' + bar(656, 173, 68, .95, "#fff");
+    return banner("--g2", "--g3") + s + '</svg></div>';
+  }
+  /* Novedades: los tres estados posibles del mes (disponible, desplegando, anunciado) */
+  function novedades() {
+    var s = '<circle cx="160" cy="120" r="84" fill="#fff" opacity=".16"/>';
+    s += '<rect x="110" y="138" width="22" height="40" rx="6" fill="#fff" opacity=".7"/><rect x="142" y="112" width="22" height="66" rx="6" fill="#fff" opacity=".85"/><rect x="174" y="82" width="22" height="96" rx="6" fill="#fff"/>';
+    s += panel();
+    var rows = [
+      { t: "Disponible", f: "var(--g3)", w: "#fff", y: 58 },
+      { t: "Desplegando", f: "var(--g4)", w: "#fff", y: 108 },
+      { t: "Anunciado", f: "#e4e7f0", w: INK, y: 158 }
+    ];
+    rows.forEach(function (r) {
+      s += '<rect x="452" y="' + r.y + '" width="108" height="24" rx="12" fill="' + r.f + '"/>' + bar(468, r.y + 7, 76, .95, r.w);
+      s += bar(576, r.y + 7, 140, .25);
+    });
+    return banner("--g2", "--g4") + s + '</svg></div>';
+  }
+
+  window.ART = { icon: icon, cover: cover, hero: hero, guia: guia, prompt: prompt, novedades: novedades };
 })();
