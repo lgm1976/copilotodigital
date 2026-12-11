@@ -275,6 +275,8 @@ a.app-card{text-decoration:none}
 .hero-visual-anuncio { align-self: center; justify-self: end; width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .hero-visual-anuncio .cover { width: 100%; aspect-ratio: 800 / 240; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .hero-visual-anuncio .cover svg { width: 100%; height: 100%; display: block; }
+.hero-visual-anuncio .hero-lista { max-width: none; justify-self: stretch; }
+.hero-ilustra svg { aspect-ratio: 800 / 240; }
 .hero-portada-rev { width: 100%; max-width: 260px; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); align-self: center; transform: rotate(2deg); }
 .hero-lista { list-style: none; margin: 0; padding: 0; align-self: center; justify-self: end; width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 10px; }
 .hero-lista li { display: flex; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
