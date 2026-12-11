@@ -1,0 +1,11 @@
+{
+  "name": "copilotodigital-herramientas",
+  "private": true,
+  "description": "Herramientas para construir copilotodigital.es",
+  "scripts": {
+    "construir": "bash construir.sh"
+  },
+  "dependencies": {
+    "jsdom": "31.2.0"
+  }
+}

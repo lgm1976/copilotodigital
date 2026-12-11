@@ -1,0 +1,79 @@
+# Construye y comprueba el sitio en cada pull request (sin publicar),
+# y lo publica en copilotodigital.es cuando un cambio entra en main.
+# Si check.js encuentra un problema, no se publica nada y la web anterior sigue en línea.
+name: Construir y publicar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: herramientas/package-lock.json
+      - name: Instalar jsdom
+        run: npm ci --prefix herramientas --no-audit --no-fund
+      - name: Construir y comprobar
+        run: bash herramientas/construir.sh
+      - name: Guardar lastmod.json para el paso final
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: lastmod
+          path: fuente/lastmod.json
+      - name: Preparar la web para GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publicar:
+    if: github.event_name != 'pull_request'
+    needs: construir
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5
+
+  guardar-fechas:
+    # Guarda en el repositorio las fechas del sitemap (fuente/lastmod.json) si han cambiado.
+    if: github.event_name != 'pull_request'
+    needs: publicar
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: lastmod
+          path: fuente
+      - name: Commit si cambia
+        run: |
+          if git diff --quiet -- fuente/lastmod.json; then echo "Sin cambios de fechas"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuente/lastmod.json
+          git commit -m "Actualizar fechas del sitemap (lastmod.json)"
+          git push
