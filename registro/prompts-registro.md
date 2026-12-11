@@ -2,7 +2,7 @@
 
 Lo mantiene la tarea "Copiloto: prompts semanales" (jueves). Antes de añadir prompts, leer este registro y los PROMPTS de content.js y content2.js para no repetir tarea, título ni enfoque. Tampoco se repiten rutinas de la revista de pago (claude/revista-data.js.txt).
 
-Reparto objetivo: primero las aplicaciones con menos prompts, hasta que todas tengan al menos 8; después, rotación.
+Reparto objetivo: primero las aplicaciones con menos prompts, hasta que todas tengan 10; después, rotación: cada semana se añade 1 prompt nuevo y se revisan 2 existentes (función cambiada, pantalla o menú distinto), o se retiran si la función ya no existe.
 
 Recuento a 10/12/2026: 49 prompts. Outlook 7, Teams 7, Excel 7, Word 7, PowerPoint 7, Chat 7, Agentes 7.
 

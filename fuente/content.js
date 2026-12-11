@@ -366,13 +366,13 @@ window.GUIDES = [
     body: `
 <p>La mayoría de equipos que prueban Copilot lo hacen durante dos semanas con entusiasmo y luego vuelven a sus hábitos. Lo que cambia el resultado es la repetición con un objetivo pequeño y medible.</p>
 <h2>Semana 1: una tarea, un prompt</h2>
-<p>Elegid una sola tarea repetitiva que moleste a todo el mundo: el triaje del correo, las notas de reunión o el resumen semanal. Compartid un único prompt y usadlo cada día. Resistid la tentación de probar diez cosas distintas.</p>
+<p>Conviene elegir una sola tarea repetitiva que moleste a todo el equipo: el triaje del correo, las notas de reunión o el resumen semanal. Se comparte un único prompt y se usa cada día. Lo mejor es resistir la tentación de probar diez cosas distintas.</p>
 <h2>Semana 2: afinar y compartir</h2>
-<p>Cada persona ajusta el prompt a su caso y comparte la versión que mejor le funciona. Un documento común con los tres mejores prompts del equipo vale más que cualquier curso. Anotad también los fallos: qué pidió, qué salió mal y cómo lo corrigió.</p>
+<p>Cada persona ajusta el prompt a su caso y comparte la versión que mejor le funciona. Un documento común con los tres mejores prompts del equipo vale más que cualquier curso. Conviene anotar también los fallos: qué se pidió, qué salió mal y cómo se corrigió.</p>
 <h2>Semana 3: ampliar a un segundo caso</h2>
-<p>Añadid otra tarea: preparar reuniones, analizar una hoja de datos o redactar un primer borrador. Es un buen momento para repasar la guía de <a href="#guia-revisar-y-proteger">revisión y protección de datos</a> con todo el equipo.</p>
+<p>Se añade otra tarea: preparar reuniones, analizar una hoja de datos o redactar un primer borrador. Es un buen momento para repasar la guía de <a href="#guia-revisar-y-proteger">revisión y protección de datos</a> con todo el equipo.</p>
 <h2>Semana 4: decidir con datos</h2>
-<p>Medid de forma sencilla. Tres preguntas bastan:</p>
+<p>Lo más sencillo es medir con tres preguntas:</p>
 <ol>
 <li>¿Cuánto tiempo semanal ahorra cada persona en las tareas elegidas, según su propia estimación?</li>
 <li>¿Qué porcentaje de resultados se usó sin cambios importantes?</li>
@@ -383,7 +383,7 @@ window.GUIDES = [
 <ul>
 <li>Empezar por la tarea más importante y complicada.</li>
 <li>No decir en voz alta qué se puede y qué no se puede pegar en el chat.</li>
-<li>Esperar que el ahorro se note sin cambiar en qué se invierte el tiempo liberado. Decidid de antemano qué haréis con esas horas.</li>
+<li>Esperar que el ahorro se note sin cambiar en qué se invierte el tiempo liberado. Conviene decidir de antemano qué se hará con esas horas.</li>
 </ul>`
   }
 ];
