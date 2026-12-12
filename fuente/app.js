@@ -189,6 +189,8 @@
     return '' +
     heroCarousel() +
 
+    '<section class="section"><div class="card"><h2>Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Un extracto de cuatro páginas de la revista Copiloto Nº 1: cómo ordenar la bandeja de Outlook el lunes y cómo preparar una reunión de Teams sin perder tiempo. Te lo enviamos al confirmar tu correo.</p><div class="cta-row"><a class="btn primary" href="/descarga/">Descargar el extracto gratis</a></div></div></section>' +
+
     '<section class="section"><div class="card"><h2>Novedades y prompts nuevos por correo</h2><p>Te avisamos cuando haya novedades de Copilot o prompts nuevos. No tiene fecha fija: solo escribimos cuando hay algo que contar. Puedes darte de baja cuando quieras.</p><div class="cta-row"><a class="btn primary" href="/suscribirse/">Suscribirme</a></div></div></section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Las cuatro piezas de un buen encargo</h2><p>Casi todo lo que sale mal con Copilot se arregla añadiendo una de estas.</p></div></div>' +
