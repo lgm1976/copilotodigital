@@ -589,6 +589,70 @@ window.GUIDES = window.GUIDES.concat([
 <li>Los nombres y cargos que aparecen son los correctos.</li>
 <li>Lo que sale fuera de la organización se ha compartido con la opción prevista y no pegado a mano.</li>
 </ul>`
+  },
+  {
+    slug: "copilot-studio-creditos-licencias",
+    title: "Copilot Studio: qué se cobra en Copilot Credits y qué cubre la licencia de Microsoft 365 Copilot",
+    app: "Chat", minutes: 7,
+    summary: "Cómo se paga un agente de Copilot Studio: tarifas en créditos, prepago o pago por uso, qué no se cobra con Microsoft 365 Copilot y qué pasa al agotarse.",
+    body: `
+<p>Crear un agente en Copilot Studio es rápido; saber cuánto costará cuando lo use medio departamento, no tanto. Esta guía explica cómo mide Microsoft el uso de los agentes, qué formas de pago existen, qué uso entra en la licencia de Microsoft 365 Copilot y qué ocurre cuando se agota la capacidad comprada. Sirve a quien construye agentes y a quien aprueba su publicación o vigila la factura. Si todavía no has creado ninguno, empieza por la guía de <a href="#guia-crear-un-agente">cómo crear un agente paso a paso</a>.</p>
+<p>Los datos salen de las páginas de Microsoft Learn sobre facturación y licencias de Copilot Studio; la de tarifas se actualizó el 24 de noviembre de 2026. Microsoft revisa estas condiciones a menudo: confirma las cifras antes de presupuestar.</p>
+<h2>La unidad de medida: Copilot Credits</h2>
+<p>Desde el 1 de septiembre de 2025, el uso de los agentes se mide en Copilot Credits, que sustituyeron a los antiguos mensajes. Microsoft indica que ni la cantidad de cada paquete prepago ni la tarifa de pago por uso cambiaron con ese relevo. Cada respuesta descuenta créditos según el trabajo que hace el agente, y una misma pregunta puede combinar varias piezas y sumar sus tarifas.</p>
+<h2>Las tarifas que conviene conocer</h2>
+<p>Las más habituales, según la tabla de Learn para el entorno estándar de Copilot Studio:</p>
+<ul>
+<li><strong>Respuesta clásica</strong>, la que sale de un tema escrito a mano: 1 crédito.</li>
+<li><strong>Respuesta generativa</strong>: 2 créditos.</li>
+<li><strong>Acción del agente</strong>: 5 créditos.</li>
+<li><strong>Consulta a los datos de la organización</strong> a través de Microsoft Graph: 10 créditos.</li>
+<li><strong>Flujos del agente</strong>: 13 créditos por cada 100 acciones. Cada vez que salta el desencadenador cuenta como una acción.</li>
+<li><strong>Procesamiento de documentos</strong>: 8 créditos por página.</li>
+</ul>
+<p>Según el ejemplo de Microsoft, una pregunta compleja respondida con datos de la organización puede costar 12 créditos: 10 por la consulta a Graph y 2 por la respuesta generativa. Los modelos de razonamiento suman un cargo por tokens.</p>
+<h2>Tres formas de pagar</h2>
+<ol>
+<li><strong>Paquetes prepago de créditos.</strong> Se contratan en el centro de administración de Microsoft 365 y dan una capacidad mensual a la organización.</li>
+<li><strong>Pago por uso.</strong> Se vincula un entorno a una suscripción de Azure mediante una directiva de facturación en el centro de administración de Power Platform. Al final de cada mes se paga solo lo consumido.</li>
+<li><strong>Plan de compra anticipada.</strong> Un compromiso de un año que se adquiere en el portal de Azure y crea una bolsa de unidades utilizable en varios productos de Microsoft.</li>
+</ol>
+<p>Además existe una licencia de prueba. Permite crear agentes y probarlos en el panel de prueba, pero no publicarlos.</p>
+<h2>Qué no se cobra a quien tiene Microsoft 365 Copilot</h2>
+<p>Según Learn, cuando una persona con licencia de Microsoft 365 Copilot usa un agente pensado para empleados en Copilot Chat, Teams o SharePoint, y el agente trabaja con la identidad de esa persona, las respuestas clásicas, las generativas y las consultas a Graph no se cobran. En los informes de consumo pueden aparecer como créditos no facturados. Ese uso está sujeto a límites de uso razonable que la página no detalla.</p>
+<p>Excepciones:</p>
+<ul>
+<li>Si el agente trabaja de forma autónoma, los flujos que inicia consumen créditos a la tarifa normal aunque la plantilla tenga licencia.</li>
+<li>Los agentes que manejan aplicaciones como lo haría una persona no entran en la licencia.</li>
+<li>Quien usa el agente sin licencia de Microsoft 365 Copilot sí consume créditos. Usar un agente publicado no exige licencia especial, pero ese consumo se descuenta de la capacidad de la organización.</li>
+</ul>
+<p>Un caso aparte son los agentes creados dentro de un entorno de Teams con Copilot Studio para Teams. Según las preguntas frecuentes de Microsoft, no consumen créditos sea quien sea quien los use. Las licencias empresariales como E3 incluyen ese plan, que permite crear agentes clásicos.</p>
+<h2>Qué pasa cuando se agota la capacidad</h2>
+<p>La capacidad prepago se cuenta por meses, se reinicia el día 1 y lo que no se gasta no pasa al mes siguiente. Cuando un entorno consume más de lo asignado entra en exceso, y Microsoft bloquea sus agentes al llegar al 125 % de la capacidad prepago de la organización. Un agente bloqueado deja de responder, incluso en mitad de una conversación, y muestra un aviso de que ha alcanzado su límite de uso. El administrador designado recibe un correo de aviso.</p>
+<p>Tres matices. El bloqueo afecta solo al entorno en exceso, no a los demás. Los entornos con pago por uso no se bloquean al agotar el prepago. Y en los flujos, sin créditos disponibles se bloquean las ejecuciones nuevas, mientras que las que ya estaban en marcha terminan con normalidad.</p>
+<h2>Cómo vigilar el consumo</h2>
+<p>El consumo de toda la organización se consulta en el centro de administración de Power Platform, en Licencias, Productos y Resumen (los nombres pueden variar según el idioma de la consola). Los datos se agregan a diario y pueden llegar con retraso. Las sesiones facturadas se pueden ver agente por agente.</p>
+<h2>Un prompt para estimar el gasto antes de publicar</h2>
+<p>Copilot Chat puede hacer la cuenta si le das tus supuestos y las tarifas vigentes de Learn:</p>
+<p><em>«Voy a publicar un agente de Copilot Studio para 40 personas, de las que 25 tienen licencia de Microsoft 365 Copilot. Cada persona le hará unas 6 preguntas al día durante 21 días laborables. Cada respuesta usa una consulta a datos de la organización (10 créditos) y una respuesta generativa (2 créditos). Además, el agente lanza un flujo autónomo que ejecuta unas 300 acciones al día (13 créditos por cada 100). Calcula los créditos mensuales que se facturarían, teniendo en cuenta que el uso de las personas con licencia no se cobra y el flujo autónomo sí. Muestra el cálculo paso a paso».</em></p>
+<p>Revisa la aritmética a mano: Copilot puede equivocarse con los números.</p>
+<h2>Límites y cuándo no conviene fiarse de la estimación</h2>
+<ul>
+<li>Las funciones en vista previa también consumen créditos a la tarifa de la tabla. Probarlas no es gratis.</li>
+<li>Las tarifas de esta guía son las del entorno estándar de Copilot Studio. Microsoft documenta otros entornos de ejecución con reglas propias, y la exención de la licencia no se aplica a todos.</li>
+<li>Estas páginas no dan precios ni el tamaño de los paquetes: remiten a la guía de licencias y a una calculadora de uso.</li>
+<li>Si el agente va a atender a clientes o a personas de fuera, la exención por licencia de empleado no aplica y todo el consumo cuenta.</li>
+<li>Un agente con muchas consultas a Graph y pocos usuarios con licencia puede salir caro; a veces basta un prompt de la <a href="#prompts">biblioteca</a>.</li>
+</ul>
+<h2>Comprobaciones antes de publicar un agente</h2>
+<ul>
+<li>Sé en qué entorno está y si ese entorno tiene prepago, pago por uso o ambos.</li>
+<li>He contado cuántas personas que lo usarán tienen licencia de Microsoft 365 Copilot.</li>
+<li>Sé si el agente lanza flujos autónomos y cuántas acciones ejecutan.</li>
+<li>He estimado el consumo mensual con las tarifas vigentes de Learn.</li>
+<li>Alguien sabe qué hacer si el agente se bloquea.</li>
+<li>Hay fecha para revisar el consumo real tras el primer mes.</li>
+</ul>`
   }
 ]);
 

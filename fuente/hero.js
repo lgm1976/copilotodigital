@@ -8,9 +8,9 @@
    fecha: AAAA-MM-DD. texto: una o dos frases, sin comillas dobles sin escapar. */
 window.HERO = {
   guias: {
-    fecha: "2026-12-07",
-    slug: "teams-recap-reuniones-licencias",
-    texto: "Qué trae el recap después de una reunión, qué licencia y qué grabación pide cada parte y qué sigue en vista previa."
+    fecha: "2026-12-14",
+    slug: "copilot-studio-creditos-licencias",
+    texto: "Cuántos créditos gasta cada respuesta de un agente, cuándo la licencia de Copilot lo cubre y por qué un agente puede bloquearse a mitad de mes."
   },
   prompts: {
     fecha: "2026-12-10",
