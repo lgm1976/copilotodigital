@@ -1,15 +1,15 @@
 {
  "/": {
-  "hash": "1946d04be88cc5b3",
-  "date": "2026-12-12"
+  "hash": "2bdced12f38e93ce",
+  "date": "2026-12-14"
  },
  "/prompts/": {
   "hash": "308d56089c6c7e23",
   "date": "2026-12-11"
  },
  "/guias/": {
-  "hash": "4eabc252565f1cbb",
-  "date": "2026-12-07"
+  "hash": "a6574944d8109a0e",
+  "date": "2026-12-14"
  },
  "/aplicaciones/": {
   "hash": "a93b884d544f7c71",
@@ -98,6 +98,10 @@
  "/guias/teams-recap-reuniones-licencias/": {
   "hash": "a073c58458a370ec",
   "date": "2026-12-07"
+ },
+ "/guias/copilot-studio-creditos-licencias/": {
+  "hash": "807943c1535ed174",
+  "date": "2026-12-14"
  },
  "/revista/": {
   "hash": "5cc8dc2b23396352",
