@@ -175,10 +175,11 @@
 
   /* Libros del autor (portada: imagen de Amazon por ASIN) */
   window.LIBROS = window.LIBROS || [
-    { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0HV7VFJY5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HV7VFJY5.01.LZZZZZZZ.jpg",
-      texto: "Tu arsenal de comandos para optimizar cada minuto de tu jornada con la IA generativa." },
-    { titulo: "Curso de Word avanzado", url: "https://www.amazon.es/dp/B0F2SDFDBY", portada: "https://images-na.ssl-images-amazon.com/images/P/B0F2SDFDBY.01.LZZZZZZZ.jpg",
-      texto: "Para crear documentos profesionales en Word, más allá de lo básico. Incluye material descargable exclusivo." }
+    { titulo: "Excel en acción", url: "https://www.amazon.es/dp/B0HW8JRSTT", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HW8JRSTT.01.LZZZZZZZ.jpg", texto: "Aprende Excel construyendo un caso real. Sale el 22 de diciembre." },
+    { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0HV7VFJY5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HV7VFJY5.01.LZZZZZZZ.jpg", texto: "Segunda edición: el método para trabajar con IA sin humo." },
+    { titulo: "Curso de Word Avanzado", url: "https://www.amazon.es/dp/B0F2SDFDBY", portada: "https://images-na.ssl-images-amazon.com/images/P/B0F2SDFDBY.01.LZZZZZZZ.jpg", texto: "Documentos profesionales, más allá de lo básico." },
+    { titulo: "Curso de Excel Avanzado", url: "https://www.amazon.es/dp/B0HTKCR6J5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HTKCR6J5.01.LZZZZZZZ.jpg", texto: "Fórmulas, tablas dinámicas y análisis con criterio." },
+    { titulo: "Curso de PowerPoint Avanzado", url: "https://www.amazon.es/dp/B0H77GBRHL", portada: "https://drive.google.com/thumbnail?id=1NQzs1_LYInieMY0UYBcnwRW0SufZsBO0&sz=w600", texto: "Presentaciones que se entienden y se recuerdan." }
   ];
 
   var imanCard = '<section class="section"><div class="card"><h2>25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar. Te enviamos el PDF a tu correo al momento.</p><div class="cta-row"><a class="btn primary" href="/prompts-gratis/">Quiero los 25 prompts</a></div></div></section>';
@@ -191,9 +192,10 @@
     return '' +
     heroCarousel() + imanCard +
 
-    '<section class="section"><div class="card"><h2>Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Un extracto de cuatro páginas de la revista Copiloto Nº 1: cómo ordenar la bandeja de Outlook el lunes y cómo preparar una reunión de Teams sin perder tiempo. Te lo enviamos al confirmar tu correo.</p><div class="cta-row"><a class="btn primary" href="/descarga/">Descargar el extracto gratis</a></div></div></section>' +
-
-    '<section class="section"><div class="card"><h2>Novedades y prompts nuevos por correo</h2><p>Te avisamos cuando haya novedades de Copilot o prompts nuevos. No tiene fecha fija: solo escribimos cuando hay algo que contar. Puedes darte de baja cuando quieras.</p><div class="cta-row"><a class="btn primary" href="/suscribirse/">Suscribirme</a></div></div></section>' +
+    '<section class="section"><div class="grid-2">' +
+    '<div class="card" style="background:linear-gradient(150deg,#2b5cf6,#7c3aed);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">📄</span><h2 style="color:#fff">Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Extracto de la revista Copiloto Nº 1: ordenar Outlook el lunes y preparar una reunión de Teams sin perder tiempo.</p><div class="cta-row"><a class="btn primary" href="/descarga/" style="background:#fff;color:#4f3fe0">Descargar el extracto gratis</a></div></div>' +
+    '<div class="card" style="background:linear-gradient(150deg,#db2777,#f97316);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">✉️</span><h2 style="color:#fff">Novedades y prompts nuevos por correo</h2><p>Solo escribimos cuando hay algo que contar: novedades de Copilot y prompts nuevos. Baja cuando quieras.</p><div class="cta-row"><a class="btn primary" href="/suscribirse/" style="background:#fff;color:#db2777">Suscribirme</a></div></div>' +
+    '</div></section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Las cuatro piezas de un buen encargo</h2><p>Casi todo lo que sale mal con Copilot se arregla añadiendo una de estas.</p></div></div>' +
       '<ol class="pieces">' +
@@ -221,7 +223,7 @@
 
     '<section class="section"><div class="section-head"><div><h2>Si quieres ir más allá: la revista</h2><p>Un número en PDF para llevar Copilot a tu semana, de lunes a viernes.</p></div></div><div class="rev-grid"><img src="/revista/portada-n1.jpg" alt="Portada de la revista Copiloto Nº 1" width="800" height="1000"><div><p><b>Copiloto Nº 1: La semana en limpio</b> es una revista en PDF de 33 páginas con doce rutinas, una para cada día laborable, para usar Copilot en Outlook, Teams, Excel, Word y PowerPoint.</p><ul><li>Rutinas de lunes a viernes con ejemplos que puedes copiar.</li><li>Una guía para escribir prompts y un plan de 30 días.</li><li>Glosario, checklist y hoja de seguimiento.</li></ul><p><b>3 € (IVA incluido).</b> Pago único, sin suscripción.</p><div class="cta-row"><a class="btn primary" href="/revista/">Ver la revista y comprarla</a></div></div></div></section>' +
 
-    '<section class="section" id="libros"><div class="section-head"><div><h2>Libros del autor</h2><p>Dos libros de Luis González, el autor de Copiloto Digital, publicados en Amazon.</p></div></div><div class="libros">' +
+    '<section class="section" id="libros"><div class="section-head"><div><h2>Libros del autor</h2><p>Los libros de Luis González Moreno, autor de Copiloto Digital, en Amazon.</p></div></div><div class="libros" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">' +
       window.LIBROS.map(function (l) {
         return '<article class="libro"><a class="libro-portada" href="' + esc(l.url) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="' + esc(l.portada) + '" alt="" width="313" height="500" loading="lazy"></a>' +
           '<div><h3>' + esc(l.titulo) + '</h3><p>' + esc(l.texto) + '</p><a class="btn small" href="' + esc(l.url) + '" target="_blank" rel="noopener">Ver en Amazon<span class="sr" style="position:absolute;left:-9999px"> (se abre en otra pestaña)</span></a></div></article>';
