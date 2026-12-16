@@ -82,6 +82,7 @@ w.GUIDES.forEach(g=>{
 for(const s of ['revista','legal','suscribirse']){fs.mkdirSync(OUT+s,{recursive:true});fs.copyFileSync(SRC+s+'.html',OUT+s+'/index.html');urls.push([BASE+'/'+s+'/',lastmod('/'+s+'/',fs.readFileSync(SRC+s+'.html','utf8'))]);}
 // Página de descarga del extracto gratuito (formulario de Brevo) y su confirmación: fuera del sitemap, como gracias.
 fs.mkdirSync(OUT+'descarga',{recursive:true});fs.copyFileSync(SRC+'descarga.html',OUT+'descarga/index.html');fs.copyFileSync(SRC+'descarga-confirmacion.html',OUT+'descarga/confirmacion.html');
+fs.mkdirSync(OUT+'prompts-gratis',{recursive:true});fs.copyFileSync(SRC+'prompts-gratis.html',OUT+'prompts-gratis/index.html');urls.push([BASE+'/prompts-gratis/',lastmod('/prompts-gratis/',fs.readFileSync(SRC+'prompts-gratis.html','utf8'))]);
 fs.mkdirSync(OUT+'gracias',{recursive:true});
 fs.copyFileSync(SRC+'gracias.html',OUT+'gracias/index.html');
 fs.writeFileSync(OUT+'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
