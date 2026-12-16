@@ -9,6 +9,8 @@ export BASE="${BASE:-https://copilotodigital.es}"
 rm -rf "$OUT"
 node herramientas/build.js
 cp -rn recursos/. "$OUT"/          # imágenes, iconos, CNAME y páginas que no genera build.js
+# Imágenes subidas como base64 (el conector de GitHub no sube binarios): se decodifican al construir
+for f in "$OUT"/revista/*.jpg.b64; do [ -e "$f" ] && base64 -d "$f" > "${f%.b64}" && rm "$f"; done
 python3 herramientas/aplicar-cabecera.py "$OUT"
 python3 herramientas/aplicar-analitica.py "$OUT"
 node herramientas/check.js | tee "$OUT/../check.log"
