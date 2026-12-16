@@ -22,10 +22,10 @@ window.HERO = {
     texto: "El rediseño de Copilot en Teams, Cowork con Edge local, conectores con escritura y lo nuevo en Excel y PowerPoint."
   },
   revista: {
-    fecha: "2026-11-21",
-    numero: 1,
-    titulo: "La semana en limpio",
-    portada: "/revista/portada-n1.jpg",
-    texto: "Doce rutinas en PDF para usar Copilot de lunes a viernes en Outlook, Teams, Excel, Word y PowerPoint. 3 €, pago único."
+    fecha: "2026-12-16",
+    numero: 2,
+    titulo: "Trabajo con memoria",
+    portada: "/revista/portada-pack.jpg",
+    texto: "Ya está el Nº 2, Trabajo con memoria. Y el pack Nº 1 + Nº 2 por 4,99 €, los dos números en PDF. Pago único."
   }
 };
