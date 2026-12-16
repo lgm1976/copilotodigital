@@ -175,11 +175,13 @@
 
   /* Libros del autor (portada: imagen de Amazon por ASIN) */
   window.LIBROS = window.LIBROS || [
-    { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0GR64CQG8", portada: "https://images-na.ssl-images-amazon.com/images/P/B0GR64CQG8.01.LZZZZZZZ.jpg",
+    { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0HV7VFJY5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HV7VFJY5.01.LZZZZZZZ.jpg",
       texto: "Tu arsenal de comandos para optimizar cada minuto de tu jornada con la IA generativa." },
     { titulo: "Curso de Word avanzado", url: "https://www.amazon.es/dp/B0F2SDFDBY", portada: "https://images-na.ssl-images-amazon.com/images/P/B0F2SDFDBY.01.LZZZZZZZ.jpg",
       texto: "Para crear documentos profesionales en Word, más allá de lo básico. Incluye material descargable exclusivo." }
   ];
+
+  var imanCard = '<section class="section"><div class="card"><h2>25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar. Te enviamos el PDF a tu correo al momento.</p><div class="cta-row"><a class="btn primary" href="/prompts-gratis/">Quiero los 25 prompts</a></div></div></section>';
 
   /* Páginas */
   function home() {
@@ -187,7 +189,7 @@
       return window.PROMPTS.filter(function (p) { return p.id === id; })[0];
     });
     return '' +
-    heroCarousel() +
+    heroCarousel() + imanCard +
 
     '<section class="section"><div class="card"><h2>Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Un extracto de cuatro páginas de la revista Copiloto Nº 1: cómo ordenar la bandeja de Outlook el lunes y cómo preparar una reunión de Teams sin perder tiempo. Te lo enviamos al confirmar tu correo.</p><div class="cta-row"><a class="btn primary" href="/descarga/">Descargar el extracto gratis</a></div></div></section>' +
 
@@ -238,7 +240,7 @@
         return '<button class="filter" type="button" data-filter="' + esc(f) + '" aria-pressed="' + (state.app === f) + '">' + esc(f === "Todos" ? "Todos" : appName(f)) + '</button>';
       }).join("") + '</div>' +
       '<div class="count" id="count" aria-live="polite"></div></div>' +
-      '<div class="grid-2" id="plist"></div>';
+      '<div class="grid-2" id="plist"></div>' + imanCard;
     return html;
   }
   function renderPromptList() {
@@ -256,7 +258,7 @@
 
   function guidesPage() {
     return '<div class="section-head"><div><h1 style="font-family:var(--display);font-size:clamp(2rem,4.5vw,2.8rem)">Guías</h1><p>Explicaciones prácticas para entender qué hace Copilot y cómo trabajar con él.</p></div></div>' +
-      '<div class="grid-3">' + window.GUIDES.map(guideCard).join("") + '</div>';
+      '<div class="grid-3">' + window.GUIDES.map(guideCard).join("") + '</div>' + imanCard;
   }
 
   function guidePage(slug) {
@@ -269,7 +271,7 @@
       (next ? '<a href="#guia-' + next.slug + '"><small>Siguiente</small>' + esc(next.title) + '</a>' : '') + '</div>';
     return '<article class="article"><a class="back" href="#guias">Volver a las guías</a>' + ART.cover(g.app, i) +
       '<div class="guide-meta"><span class="chip">' + esc(appName(g.app)) + '</span><span>' + g.minutes + ' min de lectura</span></div>' +
-      '<h1>' + esc(g.title) + '</h1><p class="summary">' + esc(g.summary) + '</p>' + g.body + nav + '</article>';
+      '<h1>' + esc(g.title) + '</h1><p class="summary">' + esc(g.summary) + '</p>' + g.body + imanCard + nav + '</article>';
   }
 
   function appsPage() {
