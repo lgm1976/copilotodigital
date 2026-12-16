@@ -182,7 +182,7 @@
     { titulo: "Curso de PowerPoint Avanzado", url: "https://www.amazon.es/dp/B0H77GBRHL", portada: "https://drive.google.com/thumbnail?id=1NQzs1_LYInieMY0UYBcnwRW0SufZsBO0&sz=w600", texto: "Presentaciones que se entienden y se recuerdan." }
   ];
 
-  var imanCard = '<section class="section"><div class="card"><h2>25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar. Te enviamos el PDF a tu correo al momento.</p><div class="cta-row"><a class="btn primary" href="/prompts-gratis/">Quiero los 25 prompts</a></div></div></section>';
+  var imanCard = '<div class="card" style="background:linear-gradient(150deg,#7c3aed,#db2777);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">🎁</span><h2 style="color:#fff">25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/prompts-gratis/" style="background:#fff;color:#7c3aed">Quiero los 25 prompts</a></div></div>';
 
   /* Páginas */
   function home() {
@@ -190,11 +190,10 @@
       return window.PROMPTS.filter(function (p) { return p.id === id; })[0];
     });
     return '' +
-    heroCarousel() + imanCard +
+    heroCarousel() + '<section class="section"><div class="grid-3">' + imanCard +
 
-    '<section class="section"><div class="grid-2">' +
-    '<div class="card" style="background:linear-gradient(150deg,#2b5cf6,#7c3aed);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">📄</span><h2 style="color:#fff">Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Extracto de la revista Copiloto Nº 1: ordenar Outlook el lunes y preparar una reunión de Teams sin perder tiempo.</p><div class="cta-row"><a class="btn primary" href="/descarga/" style="background:#fff;color:#4f3fe0">Descargar el extracto gratis</a></div></div>' +
-    '<div class="card" style="background:linear-gradient(150deg,#db2777,#f97316);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">✉️</span><h2 style="color:#fff">Novedades y prompts nuevos por correo</h2><p>Solo escribimos cuando hay algo que contar: novedades de Copilot y prompts nuevos. Baja cuando quieras.</p><div class="cta-row"><a class="btn primary" href="/suscribirse/" style="background:#fff;color:#db2777">Suscribirme</a></div></div>' +
+    '<div class="card" style="background:linear-gradient(150deg,#2b5cf6,#7c3aed);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">📄</span><h2 style="color:#fff">Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Extracto de la revista Copiloto Nº 1: ordenar Outlook el lunes y preparar una reunión de Teams sin perder tiempo.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/descarga/" style="background:#fff;color:#4f3fe0">Descargar el extracto gratis</a></div></div>' +
+    '<div class="card" style="background:linear-gradient(150deg,#db2777,#f97316);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">✉️</span><h2 style="color:#fff">Novedades y prompts nuevos por correo</h2><p>Solo escribimos cuando hay algo que contar: novedades de Copilot y prompts nuevos. Baja cuando quieras.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/suscribirse/" style="background:#fff;color:#db2777">Suscribirme</a></div></div>' +
     '</div></section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Las cuatro piezas de un buen encargo</h2><p>Casi todo lo que sale mal con Copilot se arregla añadiendo una de estas.</p></div></div>' +
@@ -242,7 +241,7 @@
         return '<button class="filter" type="button" data-filter="' + esc(f) + '" aria-pressed="' + (state.app === f) + '">' + esc(f === "Todos" ? "Todos" : appName(f)) + '</button>';
       }).join("") + '</div>' +
       '<div class="count" id="count" aria-live="polite"></div></div>' +
-      '<div class="grid-2" id="plist"></div>' + imanCard;
+      '<div class="grid-2" id="plist"></div><section class="section">' + imanCard + '</section>';
     return html;
   }
   function renderPromptList() {
@@ -260,7 +259,7 @@
 
   function guidesPage() {
     return '<div class="section-head"><div><h1 style="font-family:var(--display);font-size:clamp(2rem,4.5vw,2.8rem)">Guías</h1><p>Explicaciones prácticas para entender qué hace Copilot y cómo trabajar con él.</p></div></div>' +
-      '<div class="grid-3">' + window.GUIDES.map(guideCard).join("") + '</div>' + imanCard;
+      '<div class="grid-3">' + window.GUIDES.map(guideCard).join("") + '</div><section class="section">' + imanCard + '</section>';
   }
 
   function guidePage(slug) {
@@ -273,7 +272,7 @@
       (next ? '<a href="#guia-' + next.slug + '"><small>Siguiente</small>' + esc(next.title) + '</a>' : '') + '</div>';
     return '<article class="article"><a class="back" href="#guias">Volver a las guías</a>' + ART.cover(g.app, i) +
       '<div class="guide-meta"><span class="chip">' + esc(appName(g.app)) + '</span><span>' + g.minutes + ' min de lectura</span></div>' +
-      '<h1>' + esc(g.title) + '</h1><p class="summary">' + esc(g.summary) + '</p>' + g.body + imanCard + nav + '</article>';
+      '<h1>' + esc(g.title) + '</h1><p class="summary">' + esc(g.summary) + '</p>' + g.body + '<section class="section">' + imanCard + '</section>' + nav + '</article>';
   }
 
   function appsPage() {
