@@ -4,7 +4,7 @@ const R=(process.env.OUT||path.join(__dirname,'..','_site')).replace(/\/?$/,'/')
 // Páginas estáticas sin canonical por diseño (gracias es noindex); se avisan como informativo, no como fallo
 const SIN_CANONICAL_OK=['gracias/index.html','legal/index.html','revista/index.html'];
 // Assets que viven en el repositorio de GitHub y se conservan al subir por encima (no se generan en el build)
-const REPO_ASSETS=new Set(['/revista/portada-n1.jpg','/img/luis-retrato.png','/favicon.ico','/apple-touch-icon.png']);
+const REPO_ASSETS=new Set(['/revista/portada-n1.jpg','/revista/portada-n2.jpg','/revista/portada-pack.jpg','/img/luis-retrato.png','/favicon.ico','/apple-touch-icon.png']);
 function walk(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(d+e.name+'/'):[d+e.name])}
 const files=walk(R);
 // Dominio antiguo: ningún archivo publicado puede apuntar a copiloto-guias.pages.dev
@@ -27,7 +27,7 @@ for(const f of files.filter(f=>f.endsWith('.html'))){const h=fs.readFileSync(f,'
  {const ns=(home.match(/class="hero hero-nuevo hc-slide/g)||[]).length;must(ns===5,'carrusel de portada con '+ns+' diapositivas (deben ser 5: portada, guías, prompts, novedades y revista; revisa hero.js)')}
  must(rd('site.js').includes('function initHero'),'site.js sin el comportamiento del carrusel');
  must(home.includes('Novedades y prompts nuevos por correo')&&home.includes('/suscribirse/'),'portada sin la tarjeta de suscripción');
- must(home.includes('class="rev-grid"')&&home.includes('/revista/portada-n1.jpg'),'portada sin la sección de la revista');
+ must(home.includes('class="rev-grid"')&&home.includes('/revista/portada-n2.jpg'),'portada sin la sección de la revista');
  must(home.includes('Últimas guías'),'portada sin la sección Últimas guías');
  for(const f of ['index.html','prompts/index.html','guias/index.html','novedades/index.html','sobre/index.html'])must(['/legal/#aviso','/legal/#condiciones','/legal/#privacidad'].every(x=>rd(f).includes(x)),'pie sin enlaces legales en '+f);
  for(const f of files.filter(f=>f.endsWith('.html'))){const h=fs.readFileSync(f,'utf8'),rel=path.relative(R,f);
