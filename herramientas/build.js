@@ -88,6 +88,8 @@ fs.copyFileSync(SRC+'gracias.html',OUT+'gracias/index.html');
 // Redirección corta al canal de WhatsApp Mundo LuisGM: fuera del sitemap, como gracias.
 fs.mkdirSync(OUT+'canal',{recursive:true});
 fs.copyFileSync(SRC+'canal.html',OUT+'canal/index.html');
+// Página de lanzamiento del libro Excel en acción.
+fs.mkdirSync(OUT+'excel-en-accion',{recursive:true});fs.copyFileSync(SRC+'excel-en-accion.html',OUT+'excel-en-accion/index.html');urls.push([BASE+'/excel-en-accion/',lastmod('/excel-en-accion/',fs.readFileSync(SRC+'excel-en-accion.html','utf8'))]);
 fs.writeFileSync(OUT+'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
 fs.writeFileSync(OUT+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+u[0]+'</loc><lastmod>'+(u[1]||today)+'</lastmod></url>').join('\n')+'\n</urlset>\n');
 for(const f of ['styles.css','favicon.svg'])fs.copyFileSync(SRC+f,OUT+f);
