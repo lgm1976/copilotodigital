@@ -85,6 +85,9 @@ fs.mkdirSync(OUT+'descarga',{recursive:true});fs.copyFileSync(SRC+'descarga.html
 fs.mkdirSync(OUT+'prompts-gratis',{recursive:true});fs.copyFileSync(SRC+'prompts-gratis.html',OUT+'prompts-gratis/index.html');urls.push([BASE+'/prompts-gratis/',lastmod('/prompts-gratis/',fs.readFileSync(SRC+'prompts-gratis.html','utf8'))]);
 fs.mkdirSync(OUT+'gracias',{recursive:true});
 fs.copyFileSync(SRC+'gracias.html',OUT+'gracias/index.html');
+// Redirección corta al canal de WhatsApp Mundo LuisGM: fuera del sitemap, como gracias.
+fs.mkdirSync(OUT+'canal',{recursive:true});
+fs.copyFileSync(SRC+'canal.html',OUT+'canal/index.html');
 fs.writeFileSync(OUT+'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
 fs.writeFileSync(OUT+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+u[0]+'</loc><lastmod>'+(u[1]||today)+'</lastmod></url>').join('\n')+'\n</urlset>\n');
 for(const f of ['styles.css','favicon.svg'])fs.copyFileSync(SRC+f,OUT+f);
