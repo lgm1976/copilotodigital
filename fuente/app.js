@@ -194,7 +194,9 @@
 
     '<div class="card" style="background:linear-gradient(150deg,#2b5cf6,#7c3aed);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">📄</span><h2 style="color:#fff">Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Extracto de la revista Copiloto Nº 1: ordenar Outlook el lunes y preparar una reunión de Teams sin perder tiempo.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/descarga/" style="background:#fff;color:#4f3fe0">Descargar el extracto gratis</a></div></div>' +
     '<div class="card" style="background:linear-gradient(150deg,#db2777,#f97316);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">✉️</span><h2 style="color:#fff">Novedades y prompts nuevos por correo</h2><p>Solo escribimos cuando hay algo que contar: novedades de Copilot y prompts nuevos. Baja cuando quieras.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/suscribirse/" style="background:#fff;color:#db2777">Suscribirme</a></div></div>' +
-    '</div></section>' +
+    '</div>' +
+    '<div class="card" style="margin-top:16px;background:linear-gradient(120deg,#0b1e3a,#0e7a5f);color:#fff;border:0;flex-direction:row;align-items:center;flex-wrap:wrap;gap:20px"><span style="font-size:2.4rem" aria-hidden="true">💬</span><div style="flex:1;min-width:240px"><h2 style="color:#fff;margin:0 0 6px">Mundo LuisGM, también en WhatsApp</h2><p style="margin:0">Novedades de Copiloto Digital, Kernel Reload, los libros y la revista, directo en tu WhatsApp. Solo cuando hay algo que contar.</p></div><a class="btn primary" href="/canal/" style="background:#25d366;border-color:#25d366;color:#06281a">Unirme al canal</a></div>' +
+    '</section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Las cuatro piezas de un buen encargo</h2><p>Casi todo lo que sale mal con Copilot se arregla añadiendo una de estas.</p></div></div>' +
       '<ol class="pieces">' +
