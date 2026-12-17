@@ -175,7 +175,7 @@
 
   /* Libros del autor (portada: imagen de Amazon por ASIN) */
   window.LIBROS = window.LIBROS || [
-    { titulo: "Excel en acción", url: "https://www.amazon.es/dp/B0HW8JRSTT", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HW8JRSTT.01.LZZZZZZZ.jpg", texto: "Aprende Excel construyendo un caso real. Sale el 22 de diciembre." },
+    { titulo: "Excel en acción", url: "https://www.amazon.es/dp/B0HW8JRSTT", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HW8JRSTT.01.LZZZZZZZ.jpg", texto: "Aprende Excel construyendo un caso real. Ya disponible." },
     { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0HV7VFJY5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HV7VFJY5.01.LZZZZZZZ.jpg", texto: "Segunda edición: el método para trabajar con IA sin humo." },
     { titulo: "Curso de Word Avanzado", url: "https://www.amazon.es/dp/B0F2SDFDBY", portada: "https://images-na.ssl-images-amazon.com/images/P/B0F2SDFDBY.01.LZZZZZZZ.jpg", texto: "Documentos profesionales, más allá de lo básico." },
     { titulo: "Curso de Excel Avanzado", url: "https://www.amazon.es/dp/B0HTKCR6J5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HTKCR6J5.01.LZZZZZZZ.jpg", texto: "Fórmulas, tablas dinámicas y análisis con criterio." },
