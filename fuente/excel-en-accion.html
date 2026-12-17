@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Excel en acción, mi nuevo libro, ya está disponible | Copiloto Digital</title>
 <meta name="description" content="Excel en acción, el nuevo libro de Luis González Moreno: construye el sistema de gestión de Ofisuministros Levante en 9 módulos, con 439 páginas y 18 archivos descargables.">
+<link rel="canonical" href="https://copilotodigital.es/excel-en-accion/">
+<meta property="og:title" content="Excel en acción, mi nuevo libro, ya está disponible">
+<meta property="og:description" content="Construye el sistema de gestión de Ofisuministros Levante en 9 módulos, con 439 páginas y 18 archivos descargables.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://copilotodigital.es/excel-en-accion/">
 <link href="/fonts/fonts.css" rel="stylesheet">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
@@ -29,8 +34,17 @@
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#4f3fe0"/><path d="M21.5 11.2A7 7 0 1 0 21.5 20.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="16" r="2.2" fill="#fff"/></svg>
       Copiloto Digital
     </a>
+    <button class="nav-toggle" type="button" style="display:none" aria-expanded="false" aria-controls="nav" aria-label="Abrir el menú"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
     <nav class="nav" id="nav" aria-label="Principal"><a href="/" data-route="inicio">Inicio</a><a href="/prompts/" data-route="prompts">Prompts</a><a href="/guias/" data-route="guias">Guías</a><a href="/aplicaciones/" data-route="aplicaciones">Aplicaciones</a><a href="/novedades/" data-route="novedades">Novedades</a><a href="/revista/" data-route="revista">Revista</a><a href="/suscribirse/" data-route="suscribirse">Suscríbete</a><a href="/sobre/" data-route="sobre">Sobre el sitio</a></nav>
   </div>
+  <script>
+  (function(){var d=document.documentElement;d.classList.add("js");var h=document.currentScript.parentNode,b=h.querySelector(".nav-toggle");if(!b)return;
+  function set(o){h.classList.toggle("nav-open",o);b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Cerrar el menú":"Abrir el menú")}
+  b.addEventListener("click",function(){set(!h.classList.contains("nav-open"))});
+  h.addEventListener("click",function(e){if(e.target.closest(".nav a"))set(false)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&h.classList.contains("nav-open")){set(false);b.focus()}});
+  })();
+  </script>
 </header>
 
 <main class="wrap" id="view" tabindex="-1">
