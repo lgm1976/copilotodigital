@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "3b36ffd99769fb3d",
+  "hash": "90dd807d229d6226",
   "date": "2026-12-22"
  },
  "/prompts/": {
@@ -8,8 +8,8 @@
   "date": "2026-12-11"
  },
  "/guias/": {
-  "hash": "86dfa529d4f9ebd3",
-  "date": "2026-12-16"
+  "hash": "3468f812b7144a43",
+  "date": "2026-12-22"
  },
  "/aplicaciones/": {
   "hash": "a93b884d544f7c71",
@@ -48,8 +48,8 @@
   "date": "2026-11-23"
  },
  "/guias/agentes-primeros-pasos/": {
-  "hash": "a1fa05c1e61748a6",
-  "date": "2026-12-07"
+  "hash": "eb430bd3833c3e2e",
+  "date": "2026-12-22"
  },
  "/guias/revisar-y-proteger/": {
   "hash": "109f389d9cc25395",
@@ -68,8 +68,8 @@
   "date": "2026-11-23"
  },
  "/guias/crear-un-agente/": {
-  "hash": "707ce97eaed4cab5",
-  "date": "2026-12-07"
+  "hash": "357f98706417cb41",
+  "date": "2026-12-22"
  },
  "/guias/researcher-y-analyst/": {
   "hash": "c98f6725a34bbc88",
