@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "75041daf00d754a5",
-  "date": "2026-12-17"
+  "hash": "3b36ffd99769fb3d",
+  "date": "2026-12-22"
  },
  "/prompts/": {
   "hash": "308d56089c6c7e23",
@@ -118,5 +118,9 @@
  "/prompts-gratis/": {
   "hash": "bf48b6d7c461a12f",
   "date": "2026-12-16"
+ },
+ "/excel-en-accion/": {
+  "hash": "e9066d3263844ee4",
+  "date": "2026-12-22"
  }
 }
