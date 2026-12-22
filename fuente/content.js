@@ -309,9 +309,9 @@ window.GUIDES = [
   },
   {
     slug: "agentes-primeros-pasos",
-    title: "Agentes de Copilot: qué son y cuándo tiene sentido crear uno",
+    title: "Agentes de Copilot: qué son, cuándo crear uno y cómo dar los primeros pasos",
     app: "Chat", minutes: 7,
-    summary: "Qué es un agente de Copilot, en qué se diferencian el constructor de agentes y Copilot Studio, y cómo elegir la primera tarea.",
+    summary: "Qué es un agente de Copilot, cuándo tiene sentido crear uno, en qué se diferencian el constructor de agentes de Microsoft 365 Copilot y Copilot Studio, y cómo elegir la primera tarea.",
     body: `
 <p>Un agente es una versión de Copilot preparada para una tarea concreta: tiene instrucciones fijas, unas fuentes de conocimiento y, a veces, la capacidad de ejecutar acciones. Es la diferencia entre repetir el mismo prompt cada semana y tener un asistente que ya lo conoce.</p>
 <h2>Dos puertas de entrada</h2>
@@ -330,7 +330,11 @@ window.GUIDES = [
 <p>Prepara diez preguntas reales, incluidas dos que el agente no debería poder contestar. Si inventa respuestas a esas dos, ajusta las instrucciones antes de dárselo a nadie.</p>
 <p>Cuando tengas la tarea elegida, la guía <a href="#guia-crear-un-agente">Cómo crear un agente en Copilot paso a paso</a> explica qué escribir en cada campo, tanto en el constructor de Microsoft 365 Copilot como en Copilot Studio.</p>
 <h2>Gobierno y costes</h2>
-<p>Quién puede crear agentes, qué datos pueden leer y cómo se facturan algunas funciones avanzadas lo decide tu organización. Habla con quien administre Microsoft 365 antes de publicar nada para un grupo grande.</p>`
+<p>Quién puede crear agentes, qué datos pueden leer y cómo se facturan algunas funciones avanzadas lo decide tu organización. Habla con quien administre Microsoft 365 antes de publicar nada para un grupo grande. Si el agente se crea en Copilot Studio, el consumo se mide en Copilot Credits: la guía de <a href="#guia-copilot-studio-creditos-licencias">créditos y licencias de Copilot Studio</a> explica qué cubre la licencia de Microsoft 365 Copilot y qué se paga aparte.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Qué es un agente de Copilot?</strong> Una versión de Copilot preparada para una tarea concreta, con instrucciones fijas, unas fuentes de conocimiento definidas y, en algunos casos, capacidad de ejecutar acciones.</p>
+<p><strong>¿Cuándo tiene sentido crear un agente en Copilot?</strong> Cuando la tarea se repite cada semana o más, sus criterios se pueden escribir con claridad y un error es corregible. Si es algo puntual, un prompt de la <a href="#prompts">biblioteca</a> suele bastar.</p>
+<p><strong>¿Dónde se crea un agente: en Microsoft 365 Copilot o en Copilot Studio?</strong> Para responder con instrucciones y unas fuentes, basta el constructor de agentes de Microsoft 365 Copilot. Copilot Studio es el paso siguiente cuando el agente tiene que hacer cosas: conectarse a otros sistemas, publicarse en varios canales o seguir un control de versiones.</p>`
   },
   {
     slug: "revisar-y-proteger",
