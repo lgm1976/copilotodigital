@@ -244,7 +244,7 @@ window.GUIDES = window.GUIDES.concat([
     slug: "crear-un-agente",
     title: "Cómo crear un agente en Copilot paso a paso: constructor y Copilot Studio",
     app: "Agentes", minutes: 11,
-    summary: "Crear un agente en Microsoft 365 Copilot o en Copilot Studio: dónde se hace, qué escribir en cada campo, cómo probarlo y cómo publicarlo.",
+    summary: "Crear un agente en Copilot Studio o en Microsoft 365 Copilot, paso a paso: dónde se hace, qué escribir en cada campo, cómo probarlo, cómo publicarlo y qué licencia hace falta.",
     body: `
 <p>La guía de <a href="#guia-agentes-primeros-pasos">primeros pasos con agentes</a> explica cuándo tiene sentido crear uno. Esta va un nivel más abajo: qué hacer exactamente para crear tu agente, primero en el constructor de agentes de Microsoft 365 Copilot y después en Copilot Studio, la herramienta para agentes más completos.</p>
 <h2>Constructor o Copilot Studio: cuál elegir</h2>
@@ -295,7 +295,13 @@ window.GUIDES = window.GUIDES.concat([
 <li>No decirle qué hacer cuando no sabe la respuesta.</li>
 <li>Publicar para toda la organización sin una semana de prueba con un grupo pequeño.</li>
 </ul>
-<p>Para la mayoría de usos cotidianos, el constructor de Microsoft 365 Copilot suele bastar. Copilot Studio merece la pena cuando el agente tiene que hacer cosas, no solo responder.</p>`
+<p>Para la mayoría de usos cotidianos, el constructor de Microsoft 365 Copilot suele bastar. Copilot Studio merece la pena cuando el agente tiene que hacer cosas, no solo responder.</p>
+<h2>Preguntas frecuentes sobre crear un agente en Copilot Studio</h2>
+<p><strong>¿Cómo crear un agente en Copilot Studio, en resumen?</strong> Entra en copilotstudio.microsoft.com con tu cuenta de trabajo, describe en la página de inicio qué quieres que haga el agente, revisa el nombre, la descripción y las instrucciones que genera, añade las fuentes de conocimiento, pruébalo en el panel de prueba y pulsa Publicar para elegir en qué canales estará disponible.</p>
+<p><strong>¿Cuál es la diferencia entre el constructor de agentes y Copilot Studio?</strong> El constructor de Microsoft 365 Copilot sirve para agentes que responden a partir de instrucciones y unas fuentes concretas, sin perfil técnico. Copilot Studio es para agentes que ejecutan acciones, se conectan a otros sistemas, se publican en varios canales o necesitan un ciclo de pruebas y versiones más serio.</p>
+<p><strong>¿Se puede crear un agente sin pagar Copilot Studio?</strong> Con la licencia de prueba se puede crear y probar en el panel de prueba, pero no publicar. Y si tu organización solo tiene Copilot Studio a través de Teams, el camino y los límites son otros: confirma con tu administrador qué licencia tienes antes de construir nada para un grupo grande.</p>
+<p><strong>¿Cuánto cuesta mantener un agente creado en Copilot Studio?</strong> Depende del consumo en Copilot Credits y de cuántas personas que lo usan tienen licencia de Microsoft 365 Copilot. La guía de <a href="#guia-copilot-studio-creditos-licencias">créditos y licencias de Copilot Studio</a> explica las tarifas por función, qué uso cubre la licencia y qué pasa cuando se agota la capacidad comprada.</p>
+<p>Y si todavía no tienes claro si necesitas un agente o te basta un buen prompt, compara primero con la <a href="#prompts">biblioteca de prompts</a>: a veces la tarea se resuelve sin crear nada.</p>`
   },
   {
     slug: "researcher-y-analyst",
@@ -659,6 +665,6 @@ window.GUIDES = window.GUIDES.concat([
 /* Enlace cruzado desde la guía anterior de agentes */
 window.GUIDES.forEach(function (g) {
   if (g.slug === "agentes-primeros-pasos") {
-    g.body += '<h2>Siguientes lecturas</h2><p>Para pasar a la práctica: <a href="#guia-crear-un-agente">crear tu primer agente paso a paso</a>, <a href="#guia-researcher-y-analyst">Researcher y Analyst</a> y <a href="#guia-cowork-y-skills">Cowork y skills</a>.</p>';
+    g.body += '<h2>Siguientes lecturas</h2><p>Para pasar a la práctica: <a href="#guia-crear-un-agente">crear tu primer agente paso a paso</a>, <a href="#guia-copilot-studio-creditos-licencias">cuánto cuesta un agente en Copilot Studio</a>, <a href="#guia-researcher-y-analyst">Researcher y Analyst</a> y <a href="#guia-cowork-y-skills">Cowork y skills</a>.</p>';
   }
 });
