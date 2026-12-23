@@ -179,7 +179,7 @@
     { titulo: "La guía definitiva de la IA generativa", url: "https://www.amazon.es/dp/B0HV7VFJY5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HV7VFJY5.01.LZZZZZZZ.jpg", texto: "Segunda edición: el método para trabajar con IA sin humo." },
     { titulo: "Curso de Word Avanzado", url: "https://www.amazon.es/dp/B0F2SDFDBY", portada: "https://images-na.ssl-images-amazon.com/images/P/B0F2SDFDBY.01.LZZZZZZZ.jpg", texto: "Documentos profesionales, más allá de lo básico." },
     { titulo: "Curso de Excel Avanzado", url: "https://www.amazon.es/dp/B0HTKCR6J5", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HTKCR6J5.01.LZZZZZZZ.jpg", texto: "Fórmulas, tablas dinámicas y análisis con criterio." },
-    { titulo: "Curso de PowerPoint Avanzado", url: "https://www.amazon.es/dp/B0H77GBRHL", portada: "https://drive.google.com/thumbnail?id=1NQzs1_LYInieMY0UYBcnwRW0SufZsBO0&sz=w600", texto: "Presentaciones que se entienden y se recuerdan." }
+    { titulo: "Curso de PowerPoint Avanzado", url: "https://www.amazon.es/dp/B0HTTWXM3M", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HTTWXM3M.01.LZZZZZZZ.jpg", texto: "Presentaciones que se entienden y se recuerdan." }
   ];
 
   var imanCard = '<div class="card" style="background:linear-gradient(150deg,#7c3aed,#db2777);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">🎁</span><h2 style="color:#fff">25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/prompts-gratis/" style="background:#fff;color:#7c3aed">Quiero los 25 prompts</a></div></div>';
