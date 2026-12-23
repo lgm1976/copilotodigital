@@ -88,6 +88,7 @@ fs.copyFileSync(SRC+'gracias.html',OUT+'gracias/index.html');
 // Redirección corta al canal de WhatsApp Mundo LuisGM: fuera del sitemap, como gracias.
 fs.mkdirSync(OUT+'canal',{recursive:true});
 fs.copyFileSync(SRC+'canal.html',OUT+'canal/index.html');
+fs.mkdirSync(OUT+'facturacion-autonomos',{recursive:true});fs.copyFileSync(SRC+'facturacion-autonomos.html',OUT+'facturacion-autonomos/index.html');urls.push([BASE+'/facturacion-autonomos/',lastmod('/facturacion-autonomos/',fs.readFileSync(SRC+'facturacion-autonomos.html','utf8'))]);
 // Página de lanzamiento del libro Excel en acción.
 fs.mkdirSync(OUT+'excel-en-accion',{recursive:true});fs.copyFileSync(SRC+'excel-en-accion.html',OUT+'excel-en-accion/index.html');urls.push([BASE+'/excel-en-accion/',lastmod('/excel-en-accion/',fs.readFileSync(SRC+'excel-en-accion.html','utf8'))]);
 fs.writeFileSync(OUT+'robots.txt','User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n');
