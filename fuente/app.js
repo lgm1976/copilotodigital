@@ -201,13 +201,13 @@
   window.NOVEDADES = window.NOVEDADES || [
     { fecha: "23 de diciembre de 2026", tipo: "NUEVO PRODUCTO", titulo: "Sistema de facturación para Autónomos España 2027", texto: "Mi primer producto en Gumroad: un Excel sin macros que factura, registra y prepara el Modelo 303 y el 130 solos. 7,49 €, pago único.", imagen: "https://copilotodigital.es/revista/portada-autonomos-2027.jpg", url: "/facturacion-autonomos/", boton: "Ver el producto" }
   ];
-  function novedadesSectionHtml() {
+  window.novedadesSectionHtml = function() {
     if (!window.NOVEDADES || !window.NOVEDADES.length) return '';
     return '<section class="section" id="novedades"><div class="section-head"><div><h2>Novedades</h2><p>Lo último publicado: productos, libros y guías nuevas.</p></div></div>' +
     window.NOVEDADES.map(function (n) {
       return '<article style="display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px;flex-wrap:wrap"><a href="' + esc(n.url) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(n.imagen) + '" alt="" width="140" height="140" loading="lazy" style="width:140px;height:140px;object-fit:contain;border-radius:12px;background:#06283d;display:block"></a><div style="flex:1;min-width:240px"><p style="margin:0 0 4px;color:var(--ink-soft);font-size:.85rem;font-weight:700;letter-spacing:.04em">' + esc(n.fecha) + ' · ' + esc(n.tipo) + '</p><h3 style="margin:0 0 6px">' + esc(n.titulo) + '</h3><p style="margin:0">' + esc(n.texto) + '</p></div><a class="btn primary" href="' + esc(n.url) + '">' + esc(n.boton) + '</a></article>';
     }).join('') + '</section>';
-  }
+  };
 
 
   var imanCard = '<div class="card" style="background:linear-gradient(150deg,#7c3aed,#db2777);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">🎁</span><h2 style="color:#fff">25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/prompts-gratis/" style="background:#fff;color:#7c3aed">Quiero los 25 prompts</a></div></div>';
@@ -218,7 +218,7 @@
       return window.PROMPTS.filter(function (p) { return p.id === id; })[0];
     });
     return '' +
-    heroCarousel() + novedadesSectionHtml() + '<section class="section"><div class="grid-3">' + imanCard +
+    heroCarousel() + window.novedadesSectionHtml() + '<section class="section"><div class="grid-3">' + imanCard +
 
     '<div class="card" style="background:linear-gradient(150deg,#2b5cf6,#7c3aed);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">📄</span><h2 style="color:#fff">Descarga gratis: dos rutinas de Copilot en PDF</h2><p>Extracto de la revista Copiloto Nº 1: ordenar Outlook el lunes y preparar una reunión de Teams sin perder tiempo.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/descarga/" style="background:#fff;color:#4f3fe0">Descargar el extracto gratis</a></div></div>' +
     '<div class="card" style="background:linear-gradient(150deg,#db2777,#f97316);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">✉️</span><h2 style="color:#fff">Novedades y prompts nuevos por correo</h2><p>Solo escribimos cuando hay algo que contar: novedades de Copilot y prompts nuevos. Baja cuando quieras.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/suscribirse/" style="background:#fff;color:#db2777">Suscribirme</a></div></div>' +
