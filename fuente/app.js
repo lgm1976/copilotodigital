@@ -182,6 +182,15 @@
     { titulo: "Curso de PowerPoint Avanzado", url: "https://www.amazon.es/dp/B0HTTWXM3M", portada: "https://images-na.ssl-images-amazon.com/images/P/B0HTTWXM3M.01.LZZZZZZZ.jpg", texto: "Presentaciones que se entienden y se recuerdan." }
   ];
 
+  /* Novedades de la portada: lo último publicado (productos, libros, guías).
+     PARA AÑADIR UNA NOVEDAD: añade un objeto al principio de esta lista con
+     fecha, tipo, titulo, texto, imagen (URL completa, sin recortar: se muestra
+     con object-fit:contain), url y boton. La sección se pinta sola en la
+     portada, antes de «Libros del autor». Deja como máximo 3 o 4 visibles. */
+  window.NOVEDADES = window.NOVEDADES || [
+    { fecha: "23 de diciembre de 2026", tipo: "NUEVO PRODUCTO", titulo: "Sistema de facturación para Autónomos España 2027", texto: "Mi primer producto en Gumroad: un Excel sin macros que factura, registra y prepara el Modelo 303 y el 130 solos. 7,49 €, pago único.", imagen: "https://copilotodigital.es/revista/portada-autonomos-2027.jpg", url: "/facturacion-autonomos/", boton: "Ver el producto" }
+  ];
+
   var imanCard = '<div class="card" style="background:linear-gradient(150deg,#7c3aed,#db2777);color:#fff;border:0"><span style="font-size:2rem" aria-hidden="true">🎁</span><h2 style="color:#fff">25 prompts de Copilot gratis, en PDF</h2><p>Outlook, Teams, Excel, Word y PowerPoint: cinco prompts por herramienta, listos para copiar y pegar.</p><div class="cta-row" style="margin-top:auto"><a class="btn primary" href="/prompts-gratis/" style="background:#fff;color:#7c3aed">Quiero los 25 prompts</a></div></div>';
 
   /* Páginas */
@@ -223,6 +232,11 @@
       '<div class="grid-3">' + window.GUIDES.slice(-3).reverse().map(guideCard).join("") + '</div></section>' +
 
     '<section class="section"><div class="section-head"><div><h2>Si quieres ir más allá: la revista</h2><p>Ya va por el Nº 2: Trabajo con memoria.</p></div></div><div class="rev-grid"><img src="/revista/portada-n2.jpg" alt="Portada de la revista Copiloto Nº 2" width="800" height="1131"><div><p><b>Copiloto Nº 2: Trabajo con memoria</b> es una revista en PDF de 31 páginas sobre espacios, agentes y encargos de Copilot, con 11 fichas y prompts listos para copiar.</p><ul><li>Workspaces, los antiguos cuadernos.</li><li>Tu primer agente con Agent Builder.</li><li>Cowork: delegar con aprobación.</li></ul><p><b>3 € (IVA incluido)</b> el Nº 2, o <b>pack Nº 1 + Nº 2 por 4,99 €</b>. Pago único, sin suscripción.</p><div class="cta-row"><a class="btn primary" href="/revista/">Ver la revista y comprarla</a></div></div></div></section>' +
+
+    '<section class="section" id="novedades"><div class="section-head"><div><h2>Novedades</h2><p>Lo último publicado: productos, libros y guías nuevas.</p></div></div>' +
+    window.NOVEDADES.map(function (n) {
+      return '<article style="display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px;flex-wrap:wrap"><a href="' + esc(n.url) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(n.imagen) + '" alt="" width="140" height="140" loading="lazy" style="width:140px;height:140px;object-fit:contain;border-radius:12px;background:#06283d;display:block"></a><div style="flex:1;min-width:240px"><p style="margin:0 0 4px;color:var(--ink-soft);font-size:.85rem;font-weight:700;letter-spacing:.04em">' + esc(n.fecha) + ' · ' + esc(n.tipo) + '</p><h3 style="margin:0 0 6px">' + esc(n.titulo) + '</h3><p style="margin:0">' + esc(n.texto) + '</p></div><a class="btn primary" href="' + esc(n.url) + '">' + esc(n.boton) + '</a></article>';
+    }).join('') + '</section>' +
 
     '<section class="section" id="libros"><div class="section-head"><div><h2>Libros del autor</h2><p>Los libros de Luis González Moreno, autor de Copiloto Digital, en Amazon.</p></div></div><div class="libros">' +
       window.LIBROS.map(function (l) {
