@@ -110,7 +110,7 @@
         '<p class="lead">' + esc(hp.texto) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="#prompts">Ver los prompts</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="/revista/hero-prompts.jpg" alt="Ilustración generada con IA: el copiloto escribiendo un prompt" width="720" height="900" style="max-width:200px">' + '<ul class="hero-lista">' + ps.map(function (p) {
+      '<div class="hero-visual-anuncio" style="flex-direction:row;align-items:flex-start;gap:16px;max-width:470px"><img class="hero-portada-rev" src="/revista/hero-prompts.jpg" alt="Ilustración generada con IA: el copiloto escribiendo un prompt" width="720" height="900" style="max-width:168px;flex:none">' + '<ul class="hero-lista" style="flex:1;min-width:0">' + ps.map(function (p) {
         return '<li>' + ART.icon(p.app, 34) + '<span><b>' + esc(p.title) + '</b><small>' + esc(appName(p.app)) + '</small></span></li>';
       }).join("") + '</ul></div>' });
     var n = window.NEWS && window.NEWS[0];
@@ -122,7 +122,7 @@
         '<p class="lead">' + esc(hn.texto) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="#novedades">Ver las novedades</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="/revista/hero-actualidad.jpg" alt="Ilustración generada con IA: el copiloto anunciando novedades" width="720" height="900" style="max-width:200px">' + '<ul class="hero-lista">' + n.items.slice(0, 3).map(function (it) {
+      '<div class="hero-visual-anuncio" style="flex-direction:row;align-items:flex-start;gap:16px;max-width:470px"><img class="hero-portada-rev" src="/revista/hero-actualidad.jpg" alt="Ilustración generada con IA: el copiloto anunciando novedades" width="720" height="900" style="max-width:168px;flex:none">' + '<ul class="hero-lista" style="flex:1;min-width:0">' + n.items.slice(0, 3).map(function (it) {
         return '<li>' + ART.icon(it.app, 34) + '<span><b>' + esc(it.title) + '</b><small>' + esc(it.status) + '</small></span></li>';
       }).join("") + '</ul></div>' });
     var r = H.revista && H.revista.portada ? H.revista : { numero: 1, titulo: "La semana en limpio", portada: "/revista/portada-n1.jpg", texto: "Doce rutinas en PDF para usar Copilot de lunes a viernes en Outlook, Teams, Excel, Word y PowerPoint. 3 €, pago único." };
