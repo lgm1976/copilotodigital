@@ -85,7 +85,7 @@
         '<p class="lead">' + esc(nv0.texto) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="' + esc(nv0.url) + '">' + esc(nv0.boton) + '</a><a class="btn" href="#novedades">Todas las novedades</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio" style="background:linear-gradient(150deg,#06283d,#0b5563 55%,#0e9a7a);display:flex;align-items:center;justify-content:center"><img src="' + esc(nv0.imagen) + '" alt="Portada: ' + esc(nv0.titulo) + '" width="500" height="500" style="max-width:76%;height:auto;border-radius:14px"></div>' });
+      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="' + esc(nv0.imagen) + '" alt="Portada: ' + esc(nv0.titulo) + '" width="500" height="500" style="max-width:290px"></div>' });
     }
     /* Si un bloque de hero.js falta o se ha quedado atrás, se anuncia igualmente lo último publicado */
     var g = window.GUIDES[window.GUIDES.length - 1];
@@ -97,7 +97,7 @@
         '<p class="lead">' + esc(hg.texto || g.summary) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="#guia-' + g.slug + '">Leer la guía</a><a class="btn" href="#guias">Todas las guías</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio">' + ART.guia(g.app) + '<span class="chip">' + esc(appName(g.app)) + ' · ' + g.minutes + ' min de lectura</span></div>' });
+      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="/revista/hero-guias.jpg" alt="Ilustración generada con IA: el copiloto leyendo una guía" width="720" height="900" style="max-width:290px">' + '<span class="chip">' + esc(appName(g.app)) + ' · ' + g.minutes + ' min de lectura</span></div>' });
     var ultimo = window.PROMPTS[window.PROMPTS.length - 1];
     var hp = H.prompts && (H.prompts.ids || []).indexOf(ultimo.id) >= 0 ? H.prompts : { ids: window.PROMPTS.slice(-3).map(function (p) { return p.id; }), texto: "Los últimos añadidos a la biblioteca, con los huecos marcados para que solo tengas que rellenarlos." };
     var ps = hp.ids.map(function (id) {
@@ -110,7 +110,7 @@
         '<p class="lead">' + esc(hp.texto) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="#prompts">Ver los prompts</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio">' + ART.prompt() + '<ul class="hero-lista">' + ps.map(function (p) {
+      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="/revista/hero-prompts.jpg" alt="Ilustración generada con IA: el copiloto escribiendo un prompt" width="506" height="900" style="max-width:215px">' + '<ul class="hero-lista">' + ps.map(function (p) {
         return '<li>' + ART.icon(p.app, 34) + '<span><b>' + esc(p.title) + '</b><small>' + esc(appName(p.app)) + '</small></span></li>';
       }).join("") + '</ul></div>' });
     var n = window.NEWS && window.NEWS[0];
@@ -122,7 +122,7 @@
         '<p class="lead">' + esc(hn.texto) + '</p>' +
         '<div class="cta-row"><a class="btn primary" href="#novedades">Ver las novedades</a></div>' +
       '</div>' +
-      '<div class="hero-visual-anuncio">' + ART.novedades() + '<ul class="hero-lista">' + n.items.slice(0, 3).map(function (it) {
+      '<div class="hero-visual-anuncio"><img class="hero-portada-rev" src="/revista/hero-actualidad.jpg" alt="Ilustración generada con IA: el copiloto anunciando novedades" width="720" height="900" style="max-width:250px">' + '<ul class="hero-lista">' + n.items.slice(0, 3).map(function (it) {
         return '<li>' + ART.icon(it.app, 34) + '<span><b>' + esc(it.title) + '</b><small>' + esc(it.status) + '</small></span></li>';
       }).join("") + '</ul></div>' });
     var r = H.revista && H.revista.portada ? H.revista : { numero: 1, titulo: "La semana en limpio", portada: "/revista/portada-n1.jpg", texto: "Doce rutinas en PDF para usar Copilot de lunes a viernes en Outlook, Teams, Excel, Word y PowerPoint. 3 €, pago único." };
@@ -205,7 +205,7 @@
     if (!window.NOVEDADES || !window.NOVEDADES.length) return '';
     return '<section class="section" id="novedades"><div class="section-head"><div><h2>Novedades</h2><p>Lo último publicado: productos, libros y guías nuevas.</p></div></div>' +
     window.NOVEDADES.map(function (n) {
-      return '<article style="display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px;flex-wrap:wrap"><a href="' + esc(n.url) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(n.imagen) + '" alt="" width="140" height="140" loading="lazy" style="width:140px;height:140px;object-fit:contain;border-radius:12px;background:#06283d;display:block"></a><div style="flex:1;min-width:240px"><p style="margin:0 0 4px;color:var(--ink-soft);font-size:.85rem;font-weight:700;letter-spacing:.04em">' + esc(n.fecha) + ' · ' + esc(n.tipo) + '</p><h3 style="margin:0 0 6px">' + esc(n.titulo) + '</h3><p style="margin:0">' + esc(n.texto) + '</p></div><a class="btn primary" href="' + esc(n.url) + '">' + esc(n.boton) + '</a></article>';
+      return '<article style="display:flex;gap:18px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px;flex-wrap:wrap"><a href="' + esc(n.url) + '" tabindex="-1" aria-hidden="true"><span style="display:block;width:140px;height:140px;border-radius:var(--radius);overflow:hidden;background:#06283d;flex:none"><img src="' + esc(n.imagen) + '" alt="" width="140" height="140" loading="lazy" style="width:100%;height:100%;object-fit:contain;display:block"></span></a><div style="flex:1;min-width:240px"><p style="margin:0 0 4px;color:var(--ink-soft);font-size:.85rem;font-weight:700;letter-spacing:.04em">' + esc(n.fecha) + ' · ' + esc(n.tipo) + '</p><h3 style="margin:0 0 6px">' + esc(n.titulo) + '</h3><p style="margin:0">' + esc(n.texto) + '</p></div><a class="btn primary" href="' + esc(n.url) + '">' + esc(n.boton) + '</a></article>';
     }).join('') + '</section>';
   };
 
