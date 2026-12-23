@@ -1,8 +1,12 @@
 # Novedades de la portada
 
-La portada de copilotodigital.es tiene una sección «Novedades» (antes de
-«Libros del autor») que muestra lo último publicado: productos, libros y
-guías nuevas.
+La portada de copilotodigital.es muestra lo último publicado (productos,
+libros y guías nuevas) en dos sitios, ambos automáticos:
+
+1. La sección «Novedades», justo debajo del hero.
+2. La pestaña «Novedades» del carrusel del hero, que anuncia la novedad
+   más reciente. (La antigua pestaña «Novedades» de actualidad de Copilot
+   se llama ahora «Actualidad».)
 
 ## Cómo añadir una novedad
 
@@ -14,8 +18,10 @@ principio** de la lista:
       imagen: "URL completa de la portada o imagen",
       url: "/ruta-de-la-pagina/", boton: "Ver el producto" }
 
-- La tarjeta se pinta sola: imagen a la izquierda sin recortar
-  (object-fit: contain), fecha y tipo, título, texto y botón alineado.
+- La sección y la diapositiva se pintan solas desde esa lista: la
+  diapositiva usa la primera novedad; la sección las muestra todas.
+- Tarjetas con imagen sin recortar (object-fit: contain), fecha y tipo,
+  título, texto y botón alineado.
 - Deja como máximo 3 o 4 novedades visibles; retira las más antiguas.
 - La imagen debe estar ya publicada en el sitio (por ejemplo en
   recursos/revista/ como .jpg.b64, que se decodifica al construir) o ser
