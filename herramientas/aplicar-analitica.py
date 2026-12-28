@@ -73,6 +73,32 @@ BLOQUE_BODY = f'''{MARCA_BODY}
 </script>
 {MARCA_BODY}'''
 
+BLOQUE_EVENTOS = '''
+<script>
+(function(){
+  function iman(){ return location.pathname.indexOf('descarga') !== -1 ? 'extracto' : 'prompts'; }
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('payhip.com') !== -1) {
+      var prod = 'desconocido';
+      var m = /[?&]link=([A-Za-z0-9]+)/.exec(href); if (m) prod = m[1];
+      else { var b = /payhip\.com\/b\/([A-Za-z0-9]+)/.exec(href); if (b) prod = b[1]; }
+      gtag('event', 'clic_payhip', { producto: prod, pagina: location.pathname });
+    } else if (href.indexOf('docs.google.com/forms') !== -1) {
+      gtag('event', 'registro_iman', { iman: iman(), pagina: location.pathname });
+    }
+  }, true);
+  document.addEventListener('submit', function(){
+    if (typeof gtag === 'function') gtag('event', 'registro_iman', { iman: iman(), pagina: location.pathname });
+  }, true);
+})();
+</script>
+'''
+_i = BLOQUE_BODY.rfind(MARCA_BODY)
+BLOQUE_BODY = BLOQUE_BODY[:_i] + BLOQUE_EVENTOS + '\n' + BLOQUE_BODY[_i:]
+
 n = 0
 for ruta in glob.glob(os.path.join(RAIZ, '**', '*.html'), recursive=True):
     with open(ruta, encoding='utf-8') as f:
