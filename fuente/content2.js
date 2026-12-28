@@ -188,9 +188,9 @@ window.PROMPTS = window.PROMPTS.concat([
 window.GUIDES = window.GUIDES.concat([
   {
     slug: "cuadernos-de-copilot",
-    title: "Cuadernos de Copilot: qué son, cómo se crean y para qué sirven",
+    title: "Cuadernos de Copilot: qué son y cómo crear tu primer cuaderno",
     app: "Agentes", minutes: 6,
-    summary: "Qué es un cuaderno en Copilot, cómo crear uno paso a paso, qué se le puede pedir y en qué se diferencia del chat y de OneNote.",
+    summary: "Un cuaderno de Copilot reúne tus archivos, chats y notas en un solo espacio y responde solo con ese material. Cómo crearlo paso a paso, qué pedirle y en qué se diferencia del chat y de OneNote.",
     body: `
 <p>Un cuaderno de Copilot es un espacio de trabajo con inteligencia artificial en el que reúnes todo lo que tiene que ver con un proyecto: conversaciones con Copilot, archivos de Microsoft 365, páginas, notas de reuniones y enlaces. A partir de ahí, Copilot responde sobre ese conjunto y no sobre todo lo que podría encontrar en tu cuenta.</p>
 <h2>La diferencia está en el alcance</h2>
@@ -216,7 +216,8 @@ window.GUIDES = window.GUIDES.concat([
 <p><strong>¿Para qué sirve un cuaderno de Copilot?</strong> Para trabajar un proyecto concreto sin que se cuele información de otros: preparar un informe con sus fuentes, comparar versiones de un documento, sacar riesgos o pendientes de unas actas, o dar a alguien nuevo una forma rápida de ponerse al día.</p>
 <p><strong>¿En qué se diferencia del chat de Copilot?</strong> El chat busca en todo lo que tu cuenta puede ver; el cuaderno se limita a las referencias que has añadido. Por eso es más fácil comprobar de dónde sale cada respuesta.</p>
 <p><strong>¿Es lo mismo que un bloc de notas de OneNote?</strong> No. OneNote es para tomar y ordenar notas; el cuaderno de Copilot es para consultar un conjunto de fuentes, aunque puedas crearlo también desde OneNote.</p>
-<p><strong>¿Necesito licencia de pago?</strong> Depende de tu cuenta y de lo que haya activado tu organización, y Microsoft ha ido ampliando el acceso. Si no ves la opción, pregunta a tu administrador.</p>`
+<p><strong>¿Necesito licencia de pago?</strong> Depende de tu cuenta y de lo que haya activado tu organización, y Microsoft ha ido ampliando el acceso. Si no ves la opción, pregunta a tu administrador.</p>
+<p>Si en vez de reunir fuentes quieres que Copilot investigue o analice datos por su cuenta, eso lo hacen los agentes <a href="#guia-researcher-y-analyst">Researcher y Analyst</a>: otra forma de trabajar, complementaria a los cuadernos.</p>`
   },
   {
     slug: "pages-de-copilot",
@@ -307,7 +308,7 @@ window.GUIDES = window.GUIDES.concat([
     slug: "researcher-y-analyst",
     title: "Researcher y Analyst en Copilot: qué son y cuándo usar cada uno",
     app: "Agentes", minutes: 6,
-    summary: "Los dos agentes de razonamiento de Microsoft 365 Copilot: para qué sirve cada uno, qué pedirles y cómo comprobar lo que devuelven.",
+    summary: "Researcher investiga por ti en la web y en tus archivos de trabajo; Analyst analiza los datos de tus hojas de Excel. Cuándo usar cada uno, qué pedirles con ejemplos y cómo comprobar lo que devuelven.",
     body: `
 <p>Entre los agentes que vienen preparados en Microsoft 365 Copilot hay dos pensados para trabajo de fondo: Researcher y Analyst. Los dos dedican más tiempo a razonar que el chat habitual, y tardan más en responder.</p>
 <h2>Researcher: investigar con varias fuentes</h2>
@@ -325,7 +326,8 @@ window.GUIDES = window.GUIDES.concat([
 </ul>
 <p>El prompt <a href="#prompts">Investigación para una decisión</a> reúne estas ideas.</p>
 <h2>Cuándo no merece la pena</h2>
-<p>Para una consulta rápida, el chat normal es más ágil. Reserva estos agentes para encargos que justifiquen esperar y revisar un informe largo.</p>`
+<p>Para una consulta rápida, el chat normal es más ágil. Reserva estos agentes para encargos que justifiquen esperar y revisar un informe largo.</p>
+<p>Y lo que Researcher encuentre puedes guardarlo en un <a href="#guia-cuadernos-de-copilot">cuaderno de Copilot</a>, para seguir preguntando sobre ese material sin volver a reunirlo.</p>`
   },
   {
     slug: "cowork-y-skills",
@@ -353,9 +355,9 @@ window.GUIDES = window.GUIDES.concat([
   },
   {
     slug: "kits-de-marca",
-    title: "Kits de marca en Copilot: qué son, cómo se crean y cómo usarlos en PowerPoint",
+    title: "Kit de marca en Copilot: cómo crear tu brand kit y usarlo en PowerPoint",
     app: "PowerPoint", minutes: 6,
-    summary: "Qué contiene un kit de marca (brand kit) de Copilot, quién puede crearlo y cómo se aplica en una presentación de PowerPoint.",
+    summary: "Un kit de marca hace que Copilot genere presentaciones con tu logotipo, tus colores y tus fuentes, no con los suyos. Qué contiene, quién puede crearlo y cómo aplicarlo en PowerPoint paso a paso.",
     body: `
 <p>Una presentación generada por IA suele salir con el aspecto del propio programa. Un kit de marca (<em>brand kit</em> en la interfaz en inglés) resuelve eso: reúne plantillas, colores, tipografías, logotipos, imágenes y voz de marca para que Copilot los use cuando genera contenido.</p>
 <h2>Qué puede incluir un kit</h2>
