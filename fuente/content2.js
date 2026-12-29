@@ -661,6 +661,62 @@ window.GUIDES = window.GUIDES.concat([
 <li>Alguien sabe qué hacer si el agente se bloquea.</li>
 <li>Hay fecha para revisar el consumo real tras el primer mes.</li>
 </ul>`
+  },
+  {
+    slug: "copilot-en-onedrive",
+    title: "Copilot en OneDrive: resumir, comparar y preguntar a tus archivos sin abrirlos",
+    app: "Chat", minutes: 7,
+    summary: "Resúmenes, comparaciones y respuestas a partir de los archivos guardados en OneDrive: qué hace falta, los pasos en la web, formatos admitidos, límites de 5 archivos y 150 MB, permisos y créditos de IA.",
+    body: `
+<p>La escena se repite: una carpeta con cuatro versiones del mismo documento, un PDF largo que alguien compartió hace semanas y la duda de qué cambió entre la versión del lunes y la del jueves. Abrir cada archivo y leerlo entero es la forma lenta. Copilot en OneDrive trabaja sobre los archivos seleccionados en la propia lista de OneDrive y responde sin que haya que abrirlos uno a uno: resume, compara y contesta preguntas sobre su contenido. Esta guía explica cómo se usa desde la web, qué necesita la cuenta y dónde están sus límites, según las páginas de ayuda de Microsoft Support consultadas para escribirla.</p>
+<h2>Qué hace falta para tenerlo</h2>
+<p>Según Microsoft, Copilot en OneDrive está disponible en el sitio web de OneDrive y en PC con Windows. Hace falta una suscripción a Microsoft 365 Personal o Familia, o una cuenta profesional o educativa con licencia de Copilot. En los planes personales viene incluido con la suscripción; en Microsoft 365 Familia, solo lo tiene la persona titular, no el resto del grupo familiar. Para quien tiene licencia, está siempre activado, sin un interruptor que encender. Y un aviso de la propia Microsoft: no todas las funciones llegan a la vez a todas las cuentas ni a todos los mercados, así que si un botón no aparece, puede ser cuestión de despliegue y no de hacer algo mal.</p>
+<h2>Resumir un archivo sin abrirlo</h2>
+<ol>
+<li>Entra en onedrive.com e inicia sesión con la cuenta personal, profesional o educativa.</li>
+<li>Selecciona un archivo compatible, o hasta cinco si interesa un resumen conjunto.</li>
+<li>Pulsa el botón Copilot, abajo a la derecha en la página de OneDrive, y elige la opción de resumir. También aparece al pasar el puntero sobre el archivo y pulsar su botón de Copilot.</li>
+<li>El panel de Copilot genera el resumen. Desde ahí se puede seguir con la opción de hacer una pregunta y pedir ajustes, por ejemplo que el resumen se centre en un tema concreto.</li>
+</ol>
+<p>Vale para documentos de Word, presentaciones, hojas de cálculo y PDF, incluidos los archivos que otras personas han compartido contigo. El caso típico: los puntos principales de un informe largo minutos antes de la reunión en la que se va a hablar de él.</p>
+<h2>Comparar versiones sin leerlas dos veces</h2>
+<ol>
+<li>En el sitio web de OneDrive, selecciona hasta cinco archivos.</li>
+<li>Activa Copilot desde el botón de abajo a la derecha y elige comparar estos archivos, o desde el botón Copilot de la barra de comandos, o desde el menú de más acciones (…), Copilot, Comparar archivos.</li>
+<li>El panel muestra las diferencias y la conversación puede seguir con más preguntas sobre los mismos archivos.</li>
+</ol>
+<p>Microsoft indica que la comparación detecta diferencias como la fecha, el título, la autoría, quién modificó cada archivo por última vez y cuándo, el resumen del contenido, la ubicación y las personas participantes. Sirve para versiones de un mismo documento, pero también para ofertas, contratos parecidos o currículos que hay que mirar con el mismo criterio. Aun así, la comparación es un primer barrido: si una cifra o una cláusula decide algo, la comprobación final se hace en el documento original.</p>
+<h2>Preguntar a los archivos</h2>
+<p>Además de resumir y comparar, se pueden hacer preguntas sobre el contenido de los archivos seleccionados y recibir la respuesta en el propio chat, sin abrir cada documento a buscar el dato. Microsoft precisa un detalle importante: las preguntas y respuestas sobre archivos funcionan, por ahora, solo desde OneDrive en la web. También responden sobre archivos de SharePoint compartidos contigo, y sobre bibliotecas de documentos cuando se entra desde el acceso rápido de OneDrive web.</p>
+<p>Un prompt que aprovecha bien esta función:</p>
+<p><em>«Con los archivos seleccionados, dime qué fechas de entrega aparecen en cada uno, quién es responsable de cada entrega y en qué archivo está cada dato. Si un dato no aparece en ninguno, dilo en vez de suponerlo».</em></p>
+<h2>Tres prompts que dan más que el botón</h2>
+<ul>
+<li><strong>Resumen con destino:</strong> <em>«Resume este archivo en diez líneas como máximo, pensando en una persona que tiene que decidir si lo aprueba. Cierra con los tres riesgos que ves en el propio texto».</em></li>
+<li><strong>Comparación en tabla:</strong> <em>«Compara estos archivos y presenta las diferencias en una tabla: tema, qué dice cada archivo y qué versión es más reciente en ese punto».</em></li>
+<li><strong>Preguntas frecuentes a partir de un archivo:</strong> <em>«Prepara una lista de preguntas frecuentes con respuesta breve a partir de este documento, usando solo lo que el documento dice».</em> Es uno de los usos que la propia Microsoft pone como ejemplo.</li>
+</ul>
+<p>Hay más ideas listas para adaptar en la <a href="#prompts">biblioteca de prompts</a>.</p>
+<h2>Formatos admitidos y límites que conviene saber</h2>
+<ul>
+<li><strong>Hasta 5 archivos por acción.</strong> Resumir, comparar y preguntar comparten ese tope; Microsoft dice que trabaja para ampliarlo.</li>
+<li><strong>Archivos de menos de 150 MB.</strong></li>
+<li><strong>Formatos con texto:</strong> documentos de Office (DOC, DOCX, PPT, PPTX, XLSX), los formatos nuevos FLUID y LOOP, PDF, TXT, RTF, páginas web (ASPX, HTM, HTML) y OpenDocument (ODT, ODP).</li>
+<li><strong>Todavía no:</strong> imágenes, vídeos y grabaciones de reuniones, ni cuadernos de OneNote. Sin texto legible, no hay resumen.</li>
+<li><strong>Las carpetas no se pueden preguntar como conjunto:</strong> la pregunta y respuesta sobre una carpeta entera no está admitida; hay que seleccionar los archivos.</li>
+</ul>
+<h2>Permisos: solo lo seleccionado y solo lo permitido</h2>
+<p>Copilot solo se activa sobre los archivos que se seleccionan en OneDrive, y solo accede a archivos para los que la cuenta ya tiene permiso: los propios y los compartidos dentro de la organización. No abre puertas nuevas. En archivos cifrados con Microsoft Purview Information Protection, respeta los derechos de uso que tenga cada persona. Es la misma lógica que explica la guía de <a href="#guia-copilot-permisos-y-etiquetas">qué puede ver Copilot</a>, aplicada a la lista de archivos.</p>
+<h2>El coste en los planes personales: créditos de IA</h2>
+<p>En Microsoft 365 Personal y Familia, el uso de las funciones de IA se mide en créditos de IA. Cada acción con IA, como resumir un documento o comparar archivos, consume un crédito, y los créditos se descuentan de forma automática al usar Copilot. En cuentas profesionales o educativas manda la licencia de Copilot de la organización, no este contador personal. Antes de resumir por resumir, conviene preguntarse si la respuesta ahorra más tiempo del que cuesta la acción.</p>
+<h2>Antes de fiarte de la respuesta</h2>
+<ul>
+<li>He seleccionado los archivos correctos, y no una versión antigua con el mismo nombre.</li>
+<li>El dato importante lo he contrastado en el archivo original.</li>
+<li>Si algo no aparece, Copilot lo ha dicho en vez de rellenar el hueco.</li>
+<li>Sé si mi cuenta es Personal, Familia (y si soy la persona titular) o de trabajo, porque de eso depende el acceso y el coste.</li>
+</ul>
+<p>Cuando el trabajo ya no es consultar archivos sueltos, sino mantener un conjunto vivo de fuentes, el paso siguiente son los <a href="#guia-cuadernos-de-copilot">cuadernos de Copilot</a>. Para el día a día, en cambio, esta es probablemente la función de Copilot que más tiempo devuelve por clic: la carpeta deja de ser un montón de archivos por abrir y pasa a ser algo a lo que se le puede preguntar.</p>`
   }
 ]);
 
