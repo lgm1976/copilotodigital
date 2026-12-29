@@ -8,9 +8,9 @@
    fecha: AAAA-MM-DD. texto: una o dos frases, sin comillas dobles sin escapar. */
 window.HERO = {
   guias: {
-    fecha: "2026-12-22",
-    slug: "crear-un-agente",
-    texto: "Guía actualizada: cómo crear un agente en Copilot Studio y en el constructor de Microsoft 365 Copilot, con preguntas frecuentes y el enlace a lo que cuesta en créditos."
+    fecha: "2026-12-29",
+    slug: "copilot-en-onedrive",
+    texto: "Guía nueva: Copilot en OneDrive resume, compara y responde preguntas sobre tus archivos sin abrirlos, con sus límites de 5 archivos y 150 MB y el coste en créditos de IA."
   },
   prompts: {
     fecha: "2026-12-10",
