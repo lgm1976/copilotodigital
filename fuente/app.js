@@ -199,6 +199,7 @@
      y la primera novedad sale también como pestaña «Novedades» del carrusel.
      Deja como máximo 3 o 4 visibles. */
   window.NOVEDADES = window.NOVEDADES || [
+    { fecha: "31 de diciembre de 2026", tipo: "NUEVO PRODUCTO", titulo: "Kit de investigación con Copilot: Cuadernos y Researcher en la práctica", texto: "40 prompts listos para copiar, 5 flujos completos paso a paso con Cuadernos y Researcher, plantilla de cuaderno con ejemplos y checklist de verificación. PDF de 24 páginas, 5,99 €, pago único.", imagen: "https://copilotodigital.es/revista/portada-kit-investigacion.jpg", url: "/kit-investigacion-copilot/", boton: "Ver el producto" },
     { fecha: "23 de diciembre de 2026", tipo: "NUEVO PRODUCTO", titulo: "Sistema de facturación para Autónomos España 2027", texto: "Mi primer producto en Gumroad: un Excel sin macros que factura, registra y prepara el Modelo 303 y el 130 solos. 7,49 €, pago único.", imagen: "https://copilotodigital.es/revista/portada-autonomos-2027.jpg", url: "/facturacion-autonomos/", boton: "Ver el producto" }
   ];
   window.novedadesSectionHtml = function() {
