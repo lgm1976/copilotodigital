@@ -217,7 +217,8 @@ window.GUIDES = window.GUIDES.concat([
 <p><strong>¿En qué se diferencia del chat de Copilot?</strong> El chat busca en todo lo que tu cuenta puede ver; el cuaderno se limita a las referencias que has añadido. Por eso es más fácil comprobar de dónde sale cada respuesta.</p>
 <p><strong>¿Es lo mismo que un bloc de notas de OneNote?</strong> No. OneNote es para tomar y ordenar notas; el cuaderno de Copilot es para consultar un conjunto de fuentes, aunque puedas crearlo también desde OneNote.</p>
 <p><strong>¿Necesito licencia de pago?</strong> Depende de tu cuenta y de lo que haya activado tu organización, y Microsoft ha ido ampliando el acceso. Si no ves la opción, pregunta a tu administrador.</p>
-<p>Si en vez de reunir fuentes quieres que Copilot investigue o analice datos por su cuenta, eso lo hacen los agentes <a href="#guia-researcher-y-analyst">Researcher y Analyst</a>: otra forma de trabajar, complementaria a los cuadernos.</p>`
+<p>Si en vez de reunir fuentes quieres que Copilot investigue o analice datos por su cuenta, eso lo hacen los agentes <a href="#guia-researcher-y-analyst">Researcher y Analyst</a>: otra forma de trabajar, complementaria a los cuadernos.</p>
+<p>Y si quieres este método ya convertido en material de trabajo, el <a href="/kit-investigacion-copilot/">Kit de investigación con Copilot</a> reúne 40 prompts listos para copiar, 5 flujos completos paso a paso con Cuadernos y Researcher y una plantilla de cuaderno modelo con ejemplos rellenos.</p>`
   },
   {
     slug: "pages-de-copilot",
@@ -327,7 +328,8 @@ window.GUIDES = window.GUIDES.concat([
 <p>El prompt <a href="#prompts">Investigación para una decisión</a> reúne estas ideas.</p>
 <h2>Cuándo no merece la pena</h2>
 <p>Para una consulta rápida, el chat normal es más ágil. Reserva estos agentes para encargos que justifiquen esperar y revisar un informe largo.</p>
-<p>Y lo que Researcher encuentre puedes guardarlo en un <a href="#guia-cuadernos-de-copilot">cuaderno de Copilot</a>, para seguir preguntando sobre ese material sin volver a reunirlo.</p>`
+<p>Y lo que Researcher encuentre puedes guardarlo en un <a href="#guia-cuadernos-de-copilot">cuaderno de Copilot</a>, para seguir preguntando sobre ese material sin volver a reunirlo.</p>
+<p>Los prompts y flujos de esta guía están desarrollados, listos para copiar y pegar, en el <a href="/kit-investigacion-copilot/">Kit de investigación con Copilot</a>: 40 prompts organizados por tarea, 5 flujos completos paso a paso y una checklist de verificación para revisar lo que estos agentes devuelven.</p>`
   },
   {
     slug: "cowork-y-skills",
@@ -716,7 +718,8 @@ window.GUIDES = window.GUIDES.concat([
 <li>Si algo no aparece, Copilot lo ha dicho en vez de rellenar el hueco.</li>
 <li>Sé si mi cuenta es Personal, Familia (y si soy la persona titular) o de trabajo, porque de eso depende el acceso y el coste.</li>
 </ul>
-<p>Cuando el trabajo ya no es consultar archivos sueltos, sino mantener un conjunto vivo de fuentes, el paso siguiente son los <a href="#guia-cuadernos-de-copilot">cuadernos de Copilot</a>. Para el día a día, en cambio, esta es probablemente la función de Copilot que más tiempo devuelve por clic: la carpeta deja de ser un montón de archivos por abrir y pasa a ser algo a lo que se le puede preguntar.</p>`
+<p>Cuando el trabajo ya no es consultar archivos sueltos, sino mantener un conjunto vivo de fuentes, el paso siguiente son los <a href="#guia-cuadernos-de-copilot">cuadernos de Copilot</a>. Para el día a día, en cambio, esta es probablemente la función de Copilot que más tiempo devuelve por clic: la carpeta deja de ser un montón de archivos por abrir y pasa a ser algo a lo que se le puede preguntar.</p>
+<p>Ese paso siguiente, con el método ya hecho, está en el <a href="/kit-investigacion-copilot/">Kit de investigación con Copilot</a>: 40 prompts para resumir, comparar y sacar conclusiones de tus fuentes, 5 flujos paso a paso con Cuadernos y Researcher y una plantilla de cuaderno con ejemplos rellenos.</p>`
   }
 ]);
 
