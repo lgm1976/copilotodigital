@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "6c0f6aded22f78bb",
-  "date": "2026-12-29"
+  "hash": "54ac7f220151a560",
+  "date": "2026-12-31"
  },
  "/prompts/": {
   "hash": "308d56089c6c7e23",
@@ -60,8 +60,8 @@
   "date": "2026-12-11"
  },
  "/guias/cuadernos-de-copilot/": {
-  "hash": "2e211c9f5affc3da",
-  "date": "2026-12-28"
+  "hash": "9918d70cedc3a0be",
+  "date": "2026-12-31"
  },
  "/guias/pages-de-copilot/": {
   "hash": "78162ba98cd98691",
@@ -72,8 +72,8 @@
   "date": "2026-12-22"
  },
  "/guias/researcher-y-analyst/": {
-  "hash": "8877bab5bc1a2d1a",
-  "date": "2026-12-28"
+  "hash": "e82a3fa14e34eb37",
+  "date": "2026-12-31"
  },
  "/guias/cowork-y-skills/": {
   "hash": "fb9cfab2c756b87e",
@@ -104,8 +104,8 @@
   "date": "2026-12-14"
  },
  "/guias/copilot-en-onedrive/": {
-  "hash": "bffdc7cbcd0927a7",
-  "date": "2026-12-29"
+  "hash": "fa513777914764c3",
+  "date": "2026-12-31"
  },
  "/revista/": {
   "hash": "aa1d05137751a226",
@@ -126,6 +126,10 @@
  "/facturacion-autonomos/": {
   "hash": "6574a9ae82d8a3a7",
   "date": "2026-12-23"
+ },
+ "/kit-investigacion-copilot/": {
+  "hash": "9a9530c27b1ff2ff",
+  "date": "2026-12-31"
  },
  "/excel-en-accion/": {
   "hash": "e9066d3263844ee4",
