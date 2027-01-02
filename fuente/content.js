@@ -309,13 +309,16 @@ window.GUIDES = [
   },
   {
     slug: "agentes-primeros-pasos",
-    title: "Agentes de Copilot: qué son, cuándo crear uno y cómo dar los primeros pasos",
+    title: "Agentes de Copilot: qué son, qué tipos hay y cuándo crear el tuyo",
     app: "Chat", minutes: 7,
-    summary: "Qué es un agente de Copilot, cuándo tiene sentido crear uno, en qué se diferencian el constructor de agentes de Microsoft 365 Copilot y Copilot Studio, y cómo elegir la primera tarea.",
+    summary: "Qué es un agente de Copilot, qué tipos hay (incluidos los que ya vienen creados, Researcher y Analyst), cuándo tiene sentido crear uno, en qué se diferencian el constructor de agentes de Microsoft 365 Copilot y Copilot Studio, y cómo elegir la primera tarea.",
     body: `
 <p>Un agente es una versión de Copilot preparada para una tarea concreta: tiene instrucciones fijas, unas fuentes de conocimiento y, a veces, la capacidad de ejecutar acciones. Es la diferencia entre repetir el mismo prompt cada semana y tener un asistente que ya lo conoce.</p>
 <h2>Dos puertas de entrada</h2>
 <p>Microsoft ofrece dentro de Microsoft 365 Copilot un constructor de agentes de experiencia ligera, pensado para usuarios sin perfil técnico. Cuando hace falta más control, hay un camino para llevar ese agente a Copilot Studio con un solo paso, según el anuncio de Microsoft sobre las novedades de Ignite. Copilot Studio es la plataforma para crear, probar y publicar agentes, y permite publicarlos en Microsoft 365 Copilot y en Teams para uso personal, de un grupo piloto o de toda la organización.</p>
+<h2>Los que ya vienen creados: Researcher y Analyst</h2>
+<p>Antes de crear nada, revisa los agentes que Microsoft 365 Copilot ya trae preparados. Researcher investiga un tema en la web y en tus archivos y devuelve un informe con fuentes; Analyst trabaja sobre tus datos de Excel y los analiza. La guía de <a href="#guia-researcher-y-analyst">Researcher y Analyst</a> explica cuándo usar cada uno y cómo comprobar lo que devuelven.</p>
+<p>Si tu primera tarea es investigar algo a fondo, no necesitas construir un agente: con esos dos y un cuaderno de Copilot se cubre el flujo completo. Ese flujo, con sus prompts y su plantilla, es el que recoge el <a href="/kit-investigacion-copilot/">kit de investigación con Copilot</a>.</p>
 <h2>Cómo elegir la primera tarea</h2>
 <p>Los candidatos buenos cumplen tres condiciones:</p>
 <ol>
@@ -334,7 +337,8 @@ window.GUIDES = [
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Qué es un agente de Copilot?</strong> Una versión de Copilot preparada para una tarea concreta, con instrucciones fijas, unas fuentes de conocimiento definidas y, en algunos casos, capacidad de ejecutar acciones.</p>
 <p><strong>¿Cuándo tiene sentido crear un agente en Copilot?</strong> Cuando la tarea se repite cada semana o más, sus criterios se pueden escribir con claridad y un error es corregible. Si es algo puntual, un prompt de la <a href="#prompts">biblioteca</a> suele bastar.</p>
-<p><strong>¿Dónde se crea un agente: en Microsoft 365 Copilot o en Copilot Studio?</strong> Para responder con instrucciones y unas fuentes, basta el constructor de agentes de Microsoft 365 Copilot. Copilot Studio es el paso siguiente cuando el agente tiene que hacer cosas: conectarse a otros sistemas, publicarse en varios canales o seguir un control de versiones.</p>`
+<p><strong>¿Dónde se crea un agente: en Microsoft 365 Copilot o en Copilot Studio?</strong> Para responder con instrucciones y unas fuentes, basta el constructor de agentes de Microsoft 365 Copilot. Copilot Studio es el paso siguiente cuando el agente tiene que hacer cosas: conectarse a otros sistemas, publicarse en varios canales o seguir un control de versiones.</p>
+<p><strong>¿Qué agentes vienen ya creados en Microsoft 365 Copilot?</strong> Researcher, para investigar un tema y devolver un informe con fuentes, y Analyst, para analizar datos de Excel. Antes de crear un agente propio, comprueba si uno de los dos ya resuelve tu tarea.</p>`
   },
   {
     slug: "revisar-y-proteger",
